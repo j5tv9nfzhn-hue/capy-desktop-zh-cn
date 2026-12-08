@@ -1,0 +1,5 @@
+node_modules/
+backups/
+work/
+*.tmp
+*.capy-zh.*.tmp

@@ -1,0 +1,16 @@
+{
+  "name": "capy-desktop-zh-cn",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Capy 桌面端简体中文汉化（运行时词典注入路线，参考 claude-code-desktop-zh-cn 的 catalog 补丁思路）",
+  "type": "module",
+  "scripts": {
+    "apply": "node apply.mjs",
+    "restore": "node restore.mjs",
+    "verify": "node verify.mjs",
+    "report": "node scripts/report-misses.mjs"
+  },
+  "dependencies": {
+    "@electron/asar": "^3.4.1"
+  }
+}

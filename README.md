@@ -1,0 +1,100 @@
+# Capy 桌面端简体中文汉化
+
+面向 **Capy Desktop（Windows，Electron）** 的简体中文补丁工程。
+
+路线参考开源项目 [SAKURA1175/claude-code-desktop-zh-cn](https://github.com/SAKURA1175/claude-code-desktop-zh-cn)：**不整体替换业务 JS bundle**（避免黑屏与版本脆断），而是以“可备份、可回滚、可预览”的补丁方式本地化界面；Capy 没有 i18n catalog，因此本工程把该路线落地为：
+
+1. **运行时词典注入**：向 `_shell.html` 注入一个独立脚本，以“文本/属性精确匹配 + 动态规则”方式翻译界面，不改动任何业务 chunk；
+2. **主进程少量定点替换**：菜单、托盘、系统对话框、通知等原生字符串，按精确字面量替换（主进程无法运行 DOM 词典）；
+3. **Chromium 语言包**：补装 `locales/zh-CN.pak`，让日期/数字格式跟随简体中文。
+
+所有改动前自动备份，支持 dry-run、校验、一键回滚。
+
+## 效果截图
+
+> 原始英文界面（汉化前）：
+
+![汉化前](docs/captures/before.png)
+
+> 汉化后（设置 / 问题 / 探索 / 快捷键等页面）：
+
+![通用设置](docs/captures/settings-general.png)
+![模型设置](docs/captures/settings-models.png)
+![外观设置](docs/captures/settings-appearance.png)
+![快捷键](docs/captures/settings-shortcuts.png)
+![问题页](docs/captures/page-issues.png)
+![探索页](docs/captures/page-explore2.png)
+![安全设置](docs/captures/page-security.png)
+![拉取请求](docs/captures/final-pulls.png)
+
+## 适用环境
+
+- 仅适用于 **按本机 E:\Capy 安装的 Capy 0.11.1（electron-builder NSIS 安装包）**，其他目录用 `--app` 指定。
+- 需要在 Capy 退出时执行（或加 `--kill`）。
+
+## 使用
+
+```bat
+:: 汉化（默认不改自动更新状态）
+node apply.mjs --kill
+
+:: 汉化并禁用自动更新（推荐；创建 resources\disable-auto-update 标记）
+node apply.mjs --kill --disable-updates
+
+:: 预览改动，不落盘
+node apply.mjs --dry-run
+
+:: 恢复自动更新（删除标记）
+node apply.mjs --enable-updates
+
+:: 校验
+node verify.mjs
+node verify.mjs --live        :: 需以 --remote-debugging-port=9222 启动
+
+:: 回滚到初始备份
+node restore.mjs --kill        :: 默认使用 _origin 初始备份
+node restore.mjs --stamp 20261209013142 --kill   :: 回滚到某次应用前
+node restore.mjs --latest --kill                 :: 回滚到最近一次应用前
+```
+
+也可以直接双击 `apply.cmd`、`restore.cmd`。
+
+## 自动更新开关
+
+- `--disable-updates` 写入 `E:\Capy\resources\disable-auto-update`；存在该文件时，主进程把更新 feed 置空，检查更新立即返回空闲、不会提示/下载/退出安装。
+- 删除该文件（或 `node apply.mjs --enable-updates`）即恢复。
+- 应用升级会覆盖 `app.asar` 与 `renderer`，需要重新执行 `apply.mjs`；升级时标记文件可能保留，但补丁需重打。
+
+## 目录
+
+| 路径 | 说明 |
+|---|---|
+| `dictionary/source.tsv` | 翻译源（英文 ⇥ 中文），`\n` 转义换行 |
+| `dictionary/zh-CN.json` | 构建产物，**请勿手改** |
+| `dictionary/rules.json` | 动态字符串规则（时间、计数器、配置/选择等） |
+| `dictionary/main.json` | 主进程字面量替换对（菜单/托盘/对话框/通知） |
+| `runtime/engine.js` | 运行时注入器（MutationObserver + 词典 + 属性翻译） |
+| `runtime/zh-CN.pak` | Electron 45.3.3 的 Chromium 简体中文语言包 |
+| `scripts/` | 提取、构建、巡检、CDP 工具 |
+| `backups/_origin` | 首次应用前的原始 `app.asar` 与 `_shell.html` |
+| `backups/<时间戳>` | 每次应用的备份与清单 |
+| `docs/` | 路线说明与截图 |
+
+## 已知边界
+
+- AI 回复、用户输入、代码块、终端（xterm）、编辑器（Monaco/CodeMirror）、`contenteditable` 输入框**不翻译**。
+- 服务端下发的动态内容（插件市场描述等）只有收录进词典的固定文案会翻译；品牌/模型名、版本号、统计数字保留原文。
+- 网页内嵌的第三方页面（浏览器标签里的外部站点）不翻译，仅应用外壳（`capy://app`）生效。
+- 应用内自动更新后需重新应用；补丁不修改安装包签名，asar 完整性校验未启用（fuse 读取确认），回滚安全。
+
+## 维护词典
+
+1. 在 `dictionary/source.tsv` 增加 `英文<TAB>中文` 行；
+2. 运行 `node scripts/build-dict.mjs`；
+3. 以 `--remote-debugging-port=9222` 启动应用，`node scripts/report-misses.mjs --walk` 生成未命中报告；
+4. `node scripts/coverage.mjs --missing` 查看离线候选缺口；
+5. 重新 `node apply.mjs --kill --disable-updates` 生效。
+
+## 许可
+
+本工程代码 MIT；Capy 资源版权归 Scrapybara, Inc.。

@@ -1,0 +1,495 @@
+{
+ "texts": [
+  {
+   "text": "Issues",
+   "tag": "SPAN",
+   "cls": "mask-fade-r min-w-0 flex-1 overflow-hidden whitespace-nowrap",
+   "role": "",
+   "editable": false
+  },
+  {
+   "text": "To pick up a draggable item, press the space bar.\n    While dragging, use the arrow keys to move the item.\n    Press space again to drop the item in its new position, or press escape to cancel.",
+   "tag": "DIV",
+   "cls": "",
+   "role": "",
+   "editable": false
+  },
+  {
+   "text": "Captains",
+   "tag": "SPAN",
+   "cls": "px-2 text-sm font-medium text-foreground select-none",
+   "role": "",
+   "editable": false
+  },
+  {
+   "text": "New Captain",
+   "tag": "SPAN",
+   "cls": "mask-fade-r overflow-hidden text-base leading-5 font-normal whitespace-nowrap text-foreground",
+   "role": "",
+   "editable": false
+  },
+  {
+   "text": "Runs a crew of threads for you",
+   "tag": "SPAN",
+   "cls": "mask-fade-r overflow-hidden text-xs leading-4 font-normal whitespace-nowrap text-muted-foreground-2",
+   "role": "",
+   "editable": false
+  },
+  {
+   "text": "Threads",
+   "tag": "SPAN",
+   "cls": "px-2 text-sm font-medium text-foreground select-none",
+   "role": "",
+   "editable": false
+  },
+  {
+   "text": "Capy coding request",
+   "tag": "SPAN",
+   "cls": "mask-fade-r min-w-0 flex-1 overflow-hidden whitespace-nowrap text-base leading-5 font-semibold text-foreground",
+   "role": "",
+   "editable": false
+  },
+  {
+   "text": "24m",
+   "tag": "SPAN",
+   "cls": "min-w-[3.5ch] shrink-0 text-right text-xs tabular-nums text-foreground",
+   "role": "",
+   "editable": false
+  },
+  {
+   "text": "PC-20260907VLBC",
+   "tag": "SPAN",
+   "cls": "mask-fade-r min-w-0 overflow-hidden whitespace-nowrap text-muted-foreground-2",
+   "role": "",
+   "editable": false
+  },
+  {
+   "text": "创建鹈鹕骑自行车SVG动画",
+   "tag": "SPAN",
+   "cls": "mask-fade-r min-w-0 flex-1 overflow-hidden whitespace-nowrap text-base leading-5 font-normal text-foreground/80 dark:tex",
+   "role": "",
+   "editable": false
+  },
+  {
+   "text": "1h",
+   "tag": "SPAN",
+   "cls": "min-w-[3.5ch] shrink-0 text-right text-xs tabular-nums text-muted-foreground-2",
+   "role": "",
+   "editable": false
+  },
+  {
+   "text": "PC-20260907VLBC",
+   "tag": "SPAN",
+   "cls": "mask-fade-r min-w-0 overflow-hidden whitespace-nowrap text-muted-foreground-2",
+   "role": "",
+   "editable": false
+  },
+  {
+   "text": "To pick up a draggable item, press the space bar.\n    While dragging, use the arrow keys to move the item.\n    Press space again to drop the item in its new position, or press escape to cancel.",
+   "tag": "DIV",
+   "cls": "",
+   "role": "",
+   "editable": false
+  },
+  {
+   "text": "Capy 0.11.0",
+   "tag": "SPAN",
+   "cls": "truncate text-sm font-medium text-foreground",
+   "role": "",
+   "editable": false
+  },
+  {
+   "text": "Token efficiency and one Needs you card",
+   "tag": "SPAN",
+   "cls": "truncate text-2xs text-muted-foreground-2",
+   "role": "",
+   "editable": false
+  },
+  {
+   "text": "Issues",
+   "tag": "H1",
+   "cls": "min-w-0 truncate text-sm font-medium text-foreground ml-2.5",
+   "role": "",
+   "editable": false
+  },
+  {
+   "text": "For you",
+   "tag": "BUTTON",
+   "cls": "inline-flex h-(--h-control-sm) shrink-0 cursor-pointer items-center justify-center gap-1 rounded border-[0.5px] border-b",
+   "role": "",
+   "editable": false
+  },
+  {
+   "text": "Assigned to me",
+   "tag": "BUTTON",
+   "cls": "inline-flex h-(--h-control-sm) shrink-0 cursor-pointer items-center justify-center gap-1 rounded border-[0.5px] border-b",
+   "role": "",
+   "editable": false
+  },
+  {
+   "text": "Created by me",
+   "tag": "BUTTON",
+   "cls": "inline-flex h-(--h-control-sm) shrink-0 cursor-pointer items-center justify-center gap-1 rounded border-[0.5px] border-b",
+   "role": "",
+   "editable": false
+  },
+  {
+   "text": "Mentioned",
+   "tag": "BUTTON",
+   "cls": "inline-flex h-(--h-control-sm) shrink-0 cursor-pointer items-center justify-center gap-1 rounded border-[0.5px] border-b",
+   "role": "",
+   "editable": false
+  },
+  {
+   "text": "All",
+   "tag": "BUTTON",
+   "cls": "inline-flex h-(--h-control-sm) shrink-0 cursor-pointer items-center justify-center gap-1 rounded border-[0.5px] border-b",
+   "role": "",
+   "editable": false
+  },
+  {
+   "text": "Match",
+   "tag": "SPAN",
+   "cls": "shrink-0 font-normal text-muted-foreground-2",
+   "role": "",
+   "editable": false
+  },
+  {
+   "text": "Any filter",
+   "tag": "SPAN",
+   "cls": "min-w-0 truncate",
+   "role": "",
+   "editable": false
+  },
+  {
+   "text": "Assignee",
+   "tag": "SPAN",
+   "cls": "flex shrink-0 items-center gap-1 px-1.5 border-l-[0.5px] border-border-2 first:border-l-0 text-foreground [&_svg]:size-3",
+   "role": "",
+   "editable": false
+  },
+  {
+   "text": "is either of",
+   "tag": "BUTTON",
+   "cls": "flex shrink-0 items-center gap-1 px-1.5 border-l-[0.5px] border-border-2 first:border-l-0 h-full cursor-pointer text-mut",
+   "role": "",
+   "editable": false
+  },
+  {
+   "text": "Me",
+   "tag": "SPAN",
+   "cls": "max-w-40 truncate",
+   "role": "",
+   "editable": false
+  },
+  {
+   "text": "Captains I'm in",
+   "tag": "SPAN",
+   "cls": "max-w-40 truncate",
+   "role": "",
+   "editable": false
+  },
+  {
+   "text": "Creator",
+   "tag": "SPAN",
+   "cls": "flex shrink-0 items-center gap-1 px-1.5 border-l-[0.5px] border-border-2 first:border-l-0 text-foreground [&_svg]:size-3",
+   "role": "",
+   "editable": false
+  },
+  {
+   "text": "is either of",
+   "tag": "BUTTON",
+   "cls": "flex shrink-0 items-center gap-1 px-1.5 border-l-[0.5px] border-border-2 first:border-l-0 h-full cursor-pointer text-mut",
+   "role": "",
+   "editable": false
+  },
+  {
+   "text": "Me",
+   "tag": "SPAN",
+   "cls": "max-w-40 truncate",
+   "role": "",
+   "editable": false
+  },
+  {
+   "text": "Captains I'm in",
+   "tag": "SPAN",
+   "cls": "max-w-40 truncate",
+   "role": "",
+   "editable": false
+  },
+  {
+   "text": "Clear",
+   "tag": "BUTTON",
+   "cls": "cursor-pointer relative inline-flex items-center justify-center w-fit shrink-0 whitespace-nowrap rounded [text-box-trim:",
+   "role": "",
+   "editable": false
+  },
+  {
+   "text": "Nothing for you yet",
+   "tag": "DIV",
+   "cls": "flex items-center justify-center py-16 text-sm font-normal text-muted-foreground-2",
+   "role": "",
+   "editable": false
+  },
+  {
+   "text": "Done",
+   "tag": "BUTTON",
+   "cls": "group/collapsible flex cursor-pointer items-center text-left font-medium outline-none select-none [&_svg]:pointer-events",
+   "role": "",
+   "editable": false
+  },
+  {
+   "text": "0",
+   "tag": "SPAN",
+   "cls": "font-normal text-muted-foreground-2 tabular-nums",
+   "role": "",
+   "editable": false
+  },
+  {
+   "text": "Canceled",
+   "tag": "BUTTON",
+   "cls": "group/collapsible flex cursor-pointer items-center text-left font-medium outline-none select-none [&_svg]:pointer-events",
+   "role": "",
+   "editable": false
+  },
+  {
+   "text": "0",
+   "tag": "SPAN",
+   "cls": "font-normal text-muted-foreground-2 tabular-nums",
+   "role": "",
+   "editable": false
+  }
+ ],
+ "attrs": [
+  {
+   "attr": "aria-label",
+   "text": "Search",
+   "tag": "BUTTON"
+  },
+  {
+   "attr": "aria-label",
+   "text": "Close sidebar",
+   "tag": "BUTTON"
+  },
+  {
+   "attr": "aria-label",
+   "text": "Back",
+   "tag": "BUTTON"
+  },
+  {
+   "attr": "aria-label",
+   "text": "Forward",
+   "tag": "BUTTON"
+  },
+  {
+   "attr": "aria-label",
+   "text": "Tabs",
+   "tag": "DIV"
+  },
+  {
+   "attr": "aria-label",
+   "text": "Close tab",
+   "tag": "BUTTON"
+  },
+  {
+   "attr": "aria-label",
+   "text": "New tab",
+   "tag": "BUTTON"
+  },
+  {
+   "attr": "aria-label",
+   "text": "Home",
+   "tag": "A"
+  },
+  {
+   "attr": "aria-label",
+   "text": "Capy",
+   "tag": "SPAN"
+  },
+  {
+   "attr": "aria-label",
+   "text": "Search",
+   "tag": "BUTTON"
+  },
+  {
+   "attr": "aria-label",
+   "text": "New thread",
+   "tag": "A"
+  },
+  {
+   "attr": "aria-label",
+   "text": "Close sidebar",
+   "tag": "BUTTON"
+  },
+  {
+   "attr": "aria-label",
+   "text": "Threads",
+   "tag": "NAV"
+  },
+  {
+   "attr": "aria-label",
+   "text": "New Captain",
+   "tag": "BUTTON"
+  },
+  {
+   "attr": "aria-label",
+   "text": "Captain options",
+   "tag": "BUTTON"
+  },
+  {
+   "attr": "aria-label",
+   "text": "New Captain",
+   "tag": "SPAN"
+  },
+  {
+   "attr": "aria-label",
+   "text": "New thread",
+   "tag": "BUTTON"
+  },
+  {
+   "attr": "aria-label",
+   "text": "Thread options",
+   "tag": "BUTTON"
+  },
+  {
+   "attr": "aria-label",
+   "text": "Capy 0.11.0",
+   "tag": "BUTTON"
+  },
+  {
+   "attr": "aria-label",
+   "text": "Dismiss announcement",
+   "tag": "BUTTON"
+  },
+  {
+   "attr": "aria-label",
+   "text": "Nekoha Shizuku",
+   "tag": "BUTTON"
+  },
+  {
+   "attr": "alt",
+   "text": "Nekoha Shizuku",
+   "tag": "IMG"
+  },
+  {
+   "attr": "aria-label",
+   "text": "Main",
+   "tag": "NAV"
+  },
+  {
+   "attr": "aria-label",
+   "text": "Threads",
+   "tag": "A"
+  },
+  {
+   "attr": "aria-label",
+   "text": "Issues",
+   "tag": "A"
+  },
+  {
+   "attr": "aria-label",
+   "text": "Pull requests",
+   "tag": "A"
+  },
+  {
+   "attr": "aria-label",
+   "text": "Automations",
+   "tag": "A"
+  },
+  {
+   "attr": "aria-label",
+   "text": "Explore",
+   "tag": "A"
+  },
+  {
+   "attr": "aria-label",
+   "text": "Drive",
+   "tag": "A"
+  },
+  {
+   "attr": "aria-label",
+   "text": "Resize sidebar",
+   "tag": "BUTTON"
+  },
+  {
+   "attr": "aria-label",
+   "text": "Search",
+   "tag": "BUTTON"
+  },
+  {
+   "attr": "aria-label",
+   "text": "New issue",
+   "tag": "BUTTON"
+  },
+  {
+   "attr": "aria-label",
+   "text": "Mark all as read",
+   "tag": "BUTTON"
+  },
+  {
+   "attr": "aria-label",
+   "text": "Filter issues",
+   "tag": "BUTTON"
+  },
+  {
+   "attr": "aria-label",
+   "text": "Display options",
+   "tag": "BUTTON"
+  },
+  {
+   "attr": "aria-label",
+   "text": "Change filter match, currently any filter",
+   "tag": "BUTTON"
+  },
+  {
+   "attr": "aria-label",
+   "text": "Change Assignee filter operator, currently is either of",
+   "tag": "BUTTON"
+  },
+  {
+   "attr": "aria-label",
+   "text": "Change Assignee filter value",
+   "tag": "BUTTON"
+  },
+  {
+   "attr": "alt",
+   "text": "Nekoha Shizuku",
+   "tag": "IMG"
+  },
+  {
+   "attr": "aria-label",
+   "text": "Remove Assignee filter",
+   "tag": "BUTTON"
+  },
+  {
+   "attr": "aria-label",
+   "text": "Change Creator filter operator, currently is either of",
+   "tag": "BUTTON"
+  },
+  {
+   "attr": "aria-label",
+   "text": "Change Creator filter value",
+   "tag": "BUTTON"
+  },
+  {
+   "attr": "alt",
+   "text": "Nekoha Shizuku",
+   "tag": "IMG"
+  },
+  {
+   "attr": "aria-label",
+   "text": "Remove Creator filter",
+   "tag": "BUTTON"
+  },
+  {
+   "attr": "aria-label",
+   "text": "Resize panel",
+   "tag": "BUTTON"
+  },
+  {
+   "attr": "aria-label",
+   "text": "Notifications alt+T",
+   "tag": "SECTION"
+  }
+ ]
+}

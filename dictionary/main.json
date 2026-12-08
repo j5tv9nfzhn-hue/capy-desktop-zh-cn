@@ -1,0 +1,238 @@
+[
+ [
+  "\"Keeping awake \\xB7 recent activity\"",
+  "\"保持唤醒 · 最近活动\""
+ ],
+ [
+  "\"Stop computer use\"",
+  "\"停止电脑操作\""
+ ],
+ [
+  "\"Sign in to see your threads\"",
+  "\"登录以查看你的线程\""
+ ],
+ [
+  "\"Loading threads\\u2026\"",
+  "\"正在加载线程…\""
+ ],
+ [
+  "\"No recent threads\"",
+  "\"暂无最近线程\""
+ ],
+ [
+  "\"Recent threads\"",
+  "\"最近线程\""
+ ],
+ [
+  "\"View all threads\\u2026\"",
+  "\"查看所有线程…\""
+ ],
+ [
+  "`Quit ${i.productName}`",
+  "`退出 ${i.productName}`"
+ ],
+ [
+  "\"Computer Use: permissions granted\"",
+  "\"电脑操作：权限已授予\""
+ ],
+ [
+  "Computer Use: Grant ",
+  "电脑操作：授予 "
+ ],
+ [
+  "\"System & App Protection Override\"",
+  "\"系统与 App 保护覆盖\""
+ ],
+ [
+  "\"Device Control and Data Access\"",
+  "\"设备控制与数据访问\""
+ ],
+ [
+  "\"Accessibility\"",
+  "\"辅助功能\""
+ ],
+ [
+  "\"Screen & System Audio Recording\"",
+  "\"屏幕与系统音频录制\""
+ ],
+ [
+  "label: \"File\"",
+  "label: \"文件\""
+ ],
+ [
+  "label: \"New Thread\"",
+  "label: \"新建线程\""
+ ],
+ [
+  "label: \"Add a Computer\\u2026\"",
+  "label: \"添加一台电脑…\""
+ ],
+ [
+  "label: \"Pair with Your Other Computer\\u2026\"",
+  "label: \"与你的另一台电脑配对…\""
+ ],
+ [
+  "label: \"New Window\"",
+  "label: \"新建窗口\""
+ ],
+ [
+  "label: \"New Tab\"",
+  "label: \"新建标签页\""
+ ],
+ [
+  "label: \"Copy URL\"",
+  "label: \"复制 URL\""
+ ],
+ [
+  "label: \"Reopen Closed Tab\"",
+  "label: \"重新打开已关闭的标签页\""
+ ],
+ [
+  "label: \"Close Tab\"",
+  "label: \"关闭标签页\""
+ ],
+ [
+  "label: \"Close Other Tabs\"",
+  "label: \"关闭其他标签页\""
+ ],
+ [
+  "label: \"Close Window\"",
+  "label: \"关闭窗口\""
+ ],
+ [
+  "label: \"Check for Updates\"",
+  "label: \"检查更新\""
+ ],
+ [
+  "label: \"Preferences\"",
+  "label: \"偏好设置\""
+ ],
+ [
+  "label: \"View\"",
+  "label: \"视图\""
+ ],
+ [
+  "label: \"Actual Size\"",
+  "label: \"实际大小\""
+ ],
+ [
+  "label: \"Zoom In\"",
+  "label: \"放大\""
+ ],
+ [
+  "label: \"Zoom Out\"",
+  "label: \"缩小\""
+ ],
+ [
+  "label: \"History\"",
+  "label: \"历史记录\""
+ ],
+ [
+  "label: \"Window\"",
+  "label: \"窗口\""
+ ],
+ [
+  "label: e ? \"Unpin Tab\" : \"Pin Tab\"",
+  "label: e ? \"取消固定标签页\" : \"固定标签页\""
+ ],
+ [
+  "label: `Tab ${d}`",
+  "label: `标签页 ${d}`"
+ ],
+ [
+  "\"Move to Applications\", \"Not Now\"",
+  "\"移动到“应用程序”\", \"以后再说\""
+ ],
+ [
+  "\"Remove Pairing\", \"Cancel\"",
+  "\"移除配对\", \"取消\""
+ ],
+ [
+  "\"Restart Now\", \"Later\"",
+  "\"立即重启\", \"稍后\""
+ ],
+ [
+  "`Move ${Kr.productName} to Applications?`",
+  "`将 ${Kr.productName} 移到“应用程序”？`"
+ ],
+ [
+  "`Remove this pairing from this ${CA}?`",
+  "`从此${CA}移除此配对？`"
+ ],
+ [
+  "`A new version of ${Kr.productName} is ready to install`",
+  "`${Kr.productName} 的新版本已可安装`"
+ ],
+ [
+  "`A new version of ${Kr.productName} is downloading`",
+  "`${Kr.productName} 的新版本正在下载`"
+ ],
+ [
+  "installs when the app restarts",
+  "将在应用重启时安装"
+ ],
+ [
+  "\"An update check is already running\"",
+  "\"正在进行更新检查\""
+ ],
+ [
+  "`You're using the latest version of ${Kr.productName}`",
+  "`你正在使用最新版本的 ${Kr.productName}`"
+ ],
+ [
+  "`Current version: ${Ut.getVersion()}`",
+  "`当前版本：${Ut.getVersion()}`"
+ ],
+ [
+  "`${Kr.productName} does not update itself in this install`",
+  "`此安装中的 ${Kr.productName} 不会自我更新`"
+ ],
+ [
+  "`Current version: ${Ut.getVersion()}. Run the AppImage file directly to get automatic updates`",
+  "`当前版本：${Ut.getVersion()}。直接运行 AppImage 文件即可获得自动更新`"
+ ],
+ [
+  "`Current version: ${Ut.getVersion()}. Updates come from the package that installed ${Kr.productName}`",
+  "`当前版本：${Ut.getVersion()}。更新来自安装 ${Kr.productName} 的软件包`"
+ ],
+ [
+  "`Not enough disk space to update (needs ${e.neededMegabytes} MB)`",
+  "`磁盘空间不足，无法更新（需要 ${e.neededMegabytes} MB）`"
+ ],
+ [
+  "\"Free up space, then check for updates again\"",
+  "\"释放空间后再次检查更新\""
+ ],
+ [
+  "\"Could not check for updates\"",
+  "\"无法检查更新\""
+ ],
+ [
+  "\"Check your connection and try again\"",
+  "\"检查网络连接后重试\""
+ ],
+ [
+  "\"A new update is ready to install\"",
+  "\"新更新已准备好安装\""
+ ],
+ [
+  "\"{appName} version {version} has been downloaded and will be automatically installed on exit\"",
+  "\"{appName} 版本 {version} 已下载，将在退出时自动安装\""
+ ],
+ [
+  "`${Kr.productName} keeps running in the tray`",
+  "`${Kr.productName} 将继续在系统托盘运行`"
+ ],
+ [
+  "`Threads can still use this ${CA}. Quit from the tray menu.`",
+  "`线程仍可使用此${CA}。请从托盘菜单退出。`"
+ ],
+ [
+  "`Keeping awake \\xB7 ${e.running} ${e.running === 1 ? \"workspace\" : \"workspaces\"} running`",
+  "`保持唤醒 · ${e.running} 个工作区运行中`"
+ ],
+ [
+  "`Stop \\xB7 ${a.windows[0]?.app ?? \"Computer use\"}`",
+  "`停止 · ${a.windows[0]?.app ?? \"电脑操作\"}`"
+ ]
+]

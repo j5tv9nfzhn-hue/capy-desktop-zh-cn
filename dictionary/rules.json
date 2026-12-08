@@ -1,0 +1,182 @@
+[
+  [
+    "^Configure (.+)$",
+    "配置 $1"
+  ],
+  [
+    "^Select (?!thread$)(.+)$",
+    "选择 $1"
+  ],
+  [
+    "^Actions for (.+)$",
+    "操作：$1"
+  ],
+  [
+    "^Edit shortcut for (.+)$",
+    "编辑快捷键：$1"
+  ],
+  [
+    "^Change (.+) filter operator, currently (.+)$",
+    "更改 $1 筛选运算符，当前为“$2”"
+  ],
+  [
+    "^Change (.+) filter value(.*)$",
+    "更改 $1 筛选值"
+  ],
+  [
+    "^Remove (.+) filter$",
+    "移除 $1 筛选"
+  ],
+  [
+    "^Change filter match, currently (.+)$",
+    "更改筛选匹配方式，当前为 $1"
+  ],
+  [
+    "^Loading (.+)$",
+    "正在加载 $1"
+  ],
+  [
+    "^(\\d+) states$",
+    "$1 种状态"
+  ],
+  [
+    "^(\\d+) devices$",
+    "$1 台设备"
+  ],
+  [
+    "^(\\d+)m ago$",
+    "$1 分钟前"
+  ],
+  [
+    "^(\\d+)h ago$",
+    "$1 小时前"
+  ],
+  [
+    "^(\\d+)d ago$",
+    "$1 天前"
+  ],
+  [
+    "^Last seen (.+)$",
+    "最后在线 $1"
+  ],
+  [
+    "^(\\d+)m$",
+    "$1 分"
+  ],
+  [
+    "^(\\d+)h$",
+    "$1 小时"
+  ],
+  [
+    "^(\\d+)d$",
+    "$1 天"
+  ],
+  [
+    "^Just now$",
+    "刚刚"
+  ],
+  [
+    "^(\\d+) more$",
+    "还有 $1 个"
+  ],
+  [
+    "^Notifications alt\\+T$",
+    "通知 alt+T"
+  ],
+  [
+    "^Stop · (.+)$",
+    "停止 · $1"
+  ],
+  [
+    "^Keeping awake · recent activity$",
+    "保持唤醒 · 最近活动"
+  ],
+  [
+    "^Keeping awake · (\\d+) workspaces? running$",
+    "保持唤醒 · $1 个工作区运行中"
+  ],
+  [
+    "^Quit (.+)$",
+    "退出 $1"
+  ],
+  [
+    "^Version (.+)$",
+    "版本 $1"
+  ],
+  [
+    "^(\\d+) files?$",
+    "$1 个文件"
+  ],
+  [
+    "^(\\d+) threads?$",
+    "$1 个线程"
+  ],
+  [
+    "^(\\d+) messages?$",
+    "$1 条消息"
+  ],
+  [
+    "^(\\d+) runs?$",
+    "$1 次运行"
+  ],
+  [
+    "^([\\w.…-]+) for (.+), created (.+)$",
+    "$1，供 $2 使用，创建于 $3"
+  ],
+  [
+    "^Thread usage, (.+) tokens$",
+    "线程用量，$1 令牌"
+  ],
+  [
+    "^Capy ([\\d.]+)$",
+    "Capy $1"
+  ],
+  [
+    "^View all featured$",
+    "查看全部精选"
+  ],
+  [
+    "^View all popular$",
+    "查看全部热门"
+  ],
+  [
+    "^View all recently added$",
+    "查看全部最近添加"
+  ],
+  [
+    "^View all monitoring$",
+    "查看全部监控"
+  ],
+  [
+    "^View all deployment$",
+    "查看全部部署"
+  ],
+  [
+    "^View all database$",
+    "查看全部数据库"
+  ],
+  [
+    "^View all docs$",
+    "查看全部文档"
+  ],
+  [
+    "^View all design$",
+    "查看全部设计"
+  ],
+  [
+    "^View all payments$",
+    "查看全部支付"
+  ],
+  [
+    "^View all productivity$",
+    "查看全部效率"
+  ],
+  [
+    "^View all other$",
+    "查看全部其他"
+  ],
+  [
+    "^View all mobile$",
+    "查看全部移动端"
+  ]
+]

@@ -1,0 +1,1394 @@
+# English<TAB>简体中文；\n 表示换行。空行与 # 注释忽略。
+# ---- 壳层 / 通用 ----
+Close sidebar	关闭侧边栏
+Resize sidebar	调整侧边栏宽度
+Close tab	关闭标签页
+New tab	新标签页
+Tabs	标签页
+Back	后退
+Forward	前进
+Home	主页
+Main	主区域
+Search	搜索
+Settings	设置
+General	通用
+Profile	个人资料
+Security	安全
+Referrals	推荐奖励
+Experiments	实验功能
+Notifications	通知
+Shortcuts	快捷键
+Models	模型
+Appearance	外观
+Members	成员
+Usage	用量
+Billing	账单
+Activity	动态
+Audit log	审计日志
+Identity & access	身份与访问
+Issue states	问题状态
+Organization settings	组织设置
+Review settings	评审设置
+Agent settings	智能体设置
+Agent config	智能体配置
+Agent	智能体
+API	API
+Devices	设备
+Import	导入
+Integrations	集成
+Cloud credentials	云凭证
+MCP & plugins	MCP 与插件
+Projects & setup	项目与设置
+Git & pull requests	Git 与拉取请求
+Review	评审
+Repositories	仓库
+Organization	组织
+Search settings	搜索设置
+Search projects	搜索项目
+New project	新建项目
+Setup	设置
+Snapshot	快照
+Active	活跃
+Close	关闭
+Pending	待处理
+Invitations	邀请
+Thread configuration	线程配置
+Add to message	添加到消息
+Ask anything	随便问
+, / for commands, @ for context	，输入 / 查看命令，@ 添加上下文
+Voice input	语音输入
+No project	无项目
+Machine	机器
+Message	消息
+Nothing	无
+Done	已完成
+Canceled	已取消
+Dismiss announcement	关闭公告
+New thread	新建线程
+Capy coding request	Capy 编程请求
+Token efficiency and one Needs you card	令牌效率与一张「需要你」卡片
+Captains	队长
+New Captain	新建队长
+Runs a crew of threads for you	为你统领一队线程
+Captain options	队长选项
+Thread options	线程选项
+Threads	线程
+Thread list	线程列表
+Select thread	选择线程
+My threads	我的线程
+All threads	所有线程
+Filter threads	筛选线程
+New folder	新建文件夹
+Archived	已归档
+Hidden	已隐藏
+Participants	参与者
+is	为
+are	为
+Me	我
+You	你
+Org	组织
+Sidebar	侧边栏
+# ---- 问题 ----
+For you	为你
+Assigned to me	分配给我
+Created by me	我创建的
+Mentioned	提到我的
+All	全部
+Match	匹配
+Any filter	任意筛选
+Assignee	指派给
+Creator	创建者
+is either of	是以下任意之一
+Clear	清除
+Nothing for you yet	暂无为你准备的内容
+Nothing assigned to you	暂无分配给你的问题
+You haven't created an issue yet	你还没有创建问题
+No issues	暂无问题
+New issue	新建问题
+Mark all as read	全部标为已读
+Filter issues	筛选问题
+Captains I'm in	我加入的队长
+Change filter match, currently any filter	更改筛选匹配方式，当前为任意筛选
+Change Assignee filter operator, currently is either of	更改指派筛选运算符，当前为“是以下任意之一”
+Change Creator filter operator, currently is either of	更改创建者筛选运算符，当前为“是以下任意之一”
+Change Assignee filter value	更改指派筛选值
+Change Creator filter value	更改创建者筛选值
+Remove Assignee filter	移除指派筛选
+Remove Creator filter	移除创建者筛选
+Loading issues	正在加载问题
+Resize panel	调整面板宽度
+# ---- 拉取请求 ----
+Open	打开
+Ready to merge	可合并
+Merged	已合并
+State	状态
+4 states	4 种状态
+No pull requests yet	暂无拉取请求
+New pull request	新建拉取请求
+Filter pull requests	筛选拉取请求
+Close pull panel	关闭拉取面板
+Change State filter operator, currently is either of	更改状态筛选运算符，当前为“是以下任意之一”
+Change State filter value, currently 4 states	更改状态筛选值，当前为 4 种状态
+Remove State filter	移除状态筛选
+Pull requests	拉取请求
+# ---- 云盘 ----
+Drive	云盘
+Capy Drive	Capy 云盘
+Your drive	你的云盘
+Filter drives	筛选云盘
+Shared with	共享给
+Shared	已共享
+Scopes	范围
+Files	文件
+Name	名称
+Size	大小
+Updated	已更新
+Every thread in the organization	组织内的所有线程
+Only your threads	仅你的线程
+Nekoha's workspace	Nekoha 的工作区
+0 B	0 B
+Folders	文件夹
+Tags	标签
+# ---- 探索 ----
+Explore	探索
+Skills	技能
+Themes	主题
+Loading Explore	正在加载探索
+Search Explore	搜索探索
+Search plugins	搜索插件
+Explore types	探索类型
+Categories	分类
+Breadcrumb	面包屑
+Plugins	插件
+Instructions the agent follows, from GitHub, ranked by stars	智能体遵循的指令，来自 GitHub，按星标排序
+Palettes for light and dark, some with a wallpaper	明暗配色，部分带壁纸
+Extend what Capy can do with your tools	用你的工具扩展 Capy 的能力
+# ---- 自动化 ----
+Automations	自动化
+New automation	新建自动化
+My automations	我的自动化
+All automations	所有自动化
+Scheduled	已计划
+No automations yet	暂无自动化
+Templates	模板
+Slack customer bug triage	Slack 客户缺陷分流
+Detect customer bug reports in Slack, investigate impact, and prepare a verified fix path	在 Slack 中发现客户缺陷报告，评估影响，并准备经过验证的修复方案
+Slack support question triage	Slack 支持问题分流
+Classify technical Slack questions and draft answers grounded in repository context	对技术类 Slack 问题进行分类，并基于仓库上下文起草回答
+Linear issue to PR	Linear 问题转 PR
+Turn implementation-ready Linear issues into scoped pull requests	把可直接实施的 Linear 问题转化为范围明确的拉取请求
+Sentry issue investigation	Sentry 问题调查
+Investigate new or regressed Sentry issues and prepare verified fixes	调查新增或回归的 Sentry 问题，并准备经过验证的修复
+Sentry	Sentry
+Coming soon	即将推出
+Weekly dependency updates	每周依赖更新
+Prepare small, safe dependency updates on a weekly cadence	按每周节奏准备小而安全的依赖更新
+Custom webhook triage	自定义 Webhook 分流
+Classify and triage arbitrary external events through a secure webhook	通过安全 Webhook 对外部事件进行分类和分流
+Webhook	Webhook
+Filter automations	筛选自动化
+Cancel	取消
+Create automation	创建自动化
+Each run starts a new thread	每次运行都启动一个新线程
+New thread each run	每次运行新建线程
+Runs start their thread in this project	运行会在该项目中启动其线程
+Each run uses this person's access, models and bill	每次运行使用此人的访问权限、模型和账单
+Slack messages use the selected run-as account's name and photo instead of Capy	Slack 消息显示所选运行账户的名称和头像，而不是 Capy
+Leave the Sent by footer and the status card off this automation's Slack posts	本自动化的 Slack 帖子不显示“发送自”页脚和状态卡片
+Triggers	触发器
+Runs when any of these conditions are met	满足以下任一条件时运行
+Add trigger	添加触发器
+Add at least one trigger	至少添加一个触发器
+What Capy does when the automation triggers, trigger context is added automatically	自动化触发时 Capy 执行的操作，触发上下文会自动附加
+e.g. Triage the new Sentry issue, find the root cause, and open a pull request with a fix	例如：分流新的 Sentry 问题，找到根因，并打开带修复的拉取请求
+Limits	限制
+Extra events are skipped and start no thread	多余事件将被跳过且不启动线程
+Compute for each run's machine, project default when unset	每次运行使用的机器配置，未设置时按项目默认
+Project default	项目默认
+Organize	整理
+Where each run's thread lands on the board, applied as the owner	每次运行的线程在面板上的归属位置，按所有者应用
+Pin each run's thread in the owner's Pinned folder	将每次运行的线程固定到所有者的“已固定”文件夹
+File each run's thread into these folders	将每次运行的线程归入这些文件夹
+No folders	无文件夹
+Tag each run's thread	为每次运行的线程添加标签
+No tags	无标签
+Add a description	添加描述
+Automation description	自动化描述
+No limit	无限制
+Automation name	自动化名称
+Post as run-as person	以运行身份发布
+Quiet Slack posts	Slack 静默发布
+Max runs per day	每日最大运行次数
+Machine size	机器规格
+Runs in	运行于
+Runs as	运行身份
+Project	项目
+Model	模型
+# ---- 邀请 / 选择器 ----
+Organizations available through invitations or your verified email domain	可通过邀请或已验证邮箱域加入的组织
+No pending invitations	暂无待处理邀请
+# ---- 线程页 ----
+Loading conversation	正在加载对话
+Loading overview	正在加载概览
+Page not found	页面未找到
+Expand pane	展开面板
+Close pane	关闭面板
+Open a tab	打开标签页
+Resize panes side by side	并排调整面板宽度
+Paired device · PC-20260907VLBC	已配对的设备 · PC-20260907VLBC
+queued	已排队
+# ---- 杂项 ----
+To pick up a draggable item, press the space bar.\n    While dragging, use the arrow keys to move the item.\n    Press space again to drop the item in its new position, or press escape to cancel.	要拾取可拖动项，请按空格键。\n    拖动时用方向键移动该项。\n    再次按空格将其放到新位置，或按 Esc 取消。
+# ---- 设置 · 通用 ----
+Where a preview link opens on a plain click; modifier clicks always use the system browser	单击打开预览链接的位置；按住修饰键始终使用系统浏览器
+Capy links like pull requests stay in the app; outside a thread, the system browser opens	Capy 内部链接（如拉取请求）留在应用内；在线程之外则由系统浏览器打开
+What pressing Enter does mid-run; Newline keeps ⌘/Ctrl+Enter and ⌥/Alt+Enter sends	运行中按 Enter 的行为；“换行”保留 ⌘/Ctrl+Enter 和 ⌥/Alt+Enter 发送
+Focus the existing tab of a thread, issue, or pull request when you open it again	再次打开线程、问题或拉取请求时聚焦已存在的标签页
+Keep your latest message at the top of the chat as the reply streams in below it	回复在下方流式输出时，将你最新的消息保持在聊天顶部
+Keep Capy in the system tray; closing the window hides it instead of quitting	让 Capy 驻留系统托盘；关闭窗口时隐藏而不退出
+List pages like Issues and Pull requests above Captains and threads	将问题、拉取请求等页面列在队长和线程上方
+Editor for threads on this PC, cloud machine files open in the pane	本机线程使用的编辑器，云端机器文件在面板中打开
+Hybrid shows Captains above threads, Split shows one at a time	“混合”在顶部显示队长、下方显示线程；“分离”一次只显示一个
+Which organization's threads the tray menu follows	托盘菜单跟随哪个组织的线程
+The engine the browser omnibox searches with	浏览器地址栏使用的搜索引擎
+What pressing ⌘/Ctrl+Enter does mid-run	运行中按 ⌘/Ctrl+Enter 的行为
+Choose which pages show in the sidebar	选择侧边栏中显示哪些页面
+What pressing ⌥/Alt+Enter does mid-run	运行中按 ⌥/Alt+Enter 的行为
+Used for voice input on this device	用于本设备的语音输入
+Show Capy in the system tray	在系统托盘显示 Capy
+Start Capy when you sign in	登录时启动 Capy
+Scroll new messages to top	将新消息滚动到顶部
+System tray organization	系统托盘所属组织
+Switch to existing tab	切换到已存在的标签页
+Open external links in	在以下位置打开外部链接
+Open preview links in	在以下位置打开预览链接
+⌘/Ctrl+Enter behavior	⌘/Ctrl+Enter 行为
+⌥/Alt+Enter behavior	⌥/Alt+Enter 行为
+Show in system tray	在系统托盘显示
+Start Capy at login	登录时启动 Capy
+Edit sidebar pages	编辑侧边栏页面
+Choose an editor	选择编辑器
+Sidebar layout	侧边栏布局
+System browser	系统浏览器
+Start at login	登录时启动
+Enter behavior	Enter 行为
+System default	系统默认
+Sidebar pages	侧边栏页面
+Open files in	打开文件于
+Search engine	搜索引擎
+Pages at top	页面置顶
+Desktop app	桌面应用
+Thread pane	线程面板
+Microphone	麦克风
+Interface	界面
+Last used	上次使用
+Interrupt	打断
+Hybrid	混合
+Google	Google
+Input	输入
+Steer	引导
+Queue	排队
+# ---- 设置 · 外观 ----
+Blue/orange is the accessible alternative for red-green color blindness	蓝/橙是红绿色盲的可访问替代方案
+No wallpapers yet, save the current one or add one from Explore	暂无壁纸，可保存当前壁纸或从“探索”添加
+Submit your themes to Explore and follow their review	把你的主题提交到“探索”并跟踪审核
+Text size in diffs, files, and code blocks	差异、文件和代码块中的文字大小
+Greyed out and left out of the line count	置灰且不计入行数
+Custom image or gif for home dashboard	主页仪表盘的自定义图片或 GIF
+Editing creates your own copy of Capy	编辑会创建属于你的 Capy 副本
+Synced to every device you sign in on	同步到你登录的每台设备
+How code changes render in threads	线程中代码改动的呈现方式
+Changes apply across your devices	更改会在你的所有设备上生效
+Upload dashboard background	上传仪表盘背景
+Tests, Database, Generated	测试、数据库、生成
+Dashboard background file	仪表盘背景文件
+Hidden in pull requests	在拉取请求中隐藏
+Pick background color	选择背景色
+Pick foreground color	选择前景色
+Dashboard background	仪表盘背景
+Account wallpapers	账户壁纸
+Background effect	背景效果
+Pick accent color	选择强调色
+Appearance sync	外观同步
+Advanced colors	高级颜色
+Code font size	代码字号
+Create theme	创建主题
+Save current	保存当前
+Hidden files	隐藏文件
+Code preview	代码预览
+Your themes	你的主题
+Diff colors	差异颜色
+Absolutely	绝对
+Catppuccin	Catppuccin
+Everforest	Everforest
+Background	背景
+Foreground	前景
+Evernight	Evernight
+Firecrawl	Firecrawl
+Diff view	差异视图
+Red/green	红/绿
+Automatic	自动
+Gruvbox	Gruvbox
+Default	默认
+Unified	统一
+Palette	配色
+Synced	已同步
+Colors	颜色
+Accent	强调色
+Dither	Dither
+System	跟随系统
+Theme	主题
+Light	浅色
+Mode	模式
+OLED	OLED
+Dark	深色
+Code	代码
+Hub	Hub
+One	One
+# ---- 设置 · 线程（Capy 设置） ----
+How many levels of subagents may nest under a thread; 1 means subagents cannot spawn their own	一个线程下最多可嵌套多少层子智能体；1 表示子智能体不能再派生
+How far threads you start can fan out; Org default inherits the organization setting	你启动的线程最多能展开多少；组织默认值继承组织设置
+How many subagents may run at once across a thread's whole tree	一个线程整个树中同时最多可运行多少个子智能体
+Pinned threads and threads with an open pull request are kept	已固定和存在打开拉取请求的线程会被保留
+How Capy names, runs, and archives threads	Capy 如何命名、运行和归档线程
+Titles you set by hand are kept	你手动设置的标题会被保留
+Regenerate the title when	重新生成标题的时机
+Nested subagent depth	子智能体嵌套深度
+Archive idle threads	归档空闲线程
+Concurrent subagents	并发子智能体
+Title instructions	标题指令
+Settings scope	设置范围
+Thread titles	线程标题
+Archiving	归档
+Subagents	子智能体
+Never	从不
+Add	添加
+Off	关闭
+# ---- 设置 · 云凭证 ----
+Machines sign in to your cloud with short-lived OIDC tokens, no keys stored	机器使用短期 OIDC 令牌登录你的云，不存储密钥
+Your cloud trusts tokens Capy signs for this organization	你的云信任 Capy 为本组织签发的令牌
+Any vendor that trusts a custom OIDC provider	任何信任自定义 OIDC 提供方的供应商
+Read-only Vercel Remote Cache for turbo	供 turbo 使用的只读 Vercel 远程缓存
+Entra workload identity federation	Entra 工作负载身份联合
+Workload Identity Federation	工作负载身份联合
+IAM role with web identity	使用 Web 身份的 IAM 角色
+HashiCorp Vault JWT auth	HashiCorp Vault JWT 认证
+Turborepo Remote Cache	Turborepo 远程缓存
+Copy discovery URL	复制发现 URL
+Copy issuer URL	复制签发方 URL
+Discovery URL	发现 URL
+Not connected	未连接
+discovery URL	发现 URL
+Copy JWKS URL	复制 JWKS URL
+Google Cloud	Google Cloud
+Generic OIDC	通用 OIDC
+Issuer URL	签发方 URL
+issuer URL	签发方 URL
+JWKS URL	JWKS URL
+Issuer	签发方
+Clouds	云平台
+Vercel	Vercel
+Vault	Vault
+Azure	Azure
+AWS	AWS
+# ---- 设置 · 设备 ----
+Capy may move a thread to the cloud or back to this device when that unblocks the work, and says so in the thread. Off: only you can move a thread, from the machine menu below the message box or by asking.	当移动到云端有助于推进工作时，Capy 可以把线程移到云端或移回本设备，并在线程中说明。“关闭”：只有你能移动线程，可通过消息框下方的机器菜单或直接请求。
+Keep a temporary cloud copy of uncommitted work on this device, respecting .gitignore, so a thread can move to the cloud while the device is offline.	在云端保留本设备未提交工作的临时副本（遵循 .gitignore），以便设备离线时线程仍可移至云端。
+How a device thread's workspace moves between this device and the cloud	设备线程的工作区如何在本设备与云端之间移动
+Let Capy move threads between this device and the cloud	允许 Capy 在本设备与云端之间移动线程
+The machines you paired to this organization	你已配对此组织的机器
+Run Capy on your own machine	在你自己的机器上运行 Capy
+Connected, this PC	已连接，本机
+Last seen 38m ago	最后在线 38 分钟前
+Cloud checkpoints	云端检查点
+Moving threads	移动线程
+Pair a device	配对设备
+Your devices	你的设备
+2 devices	2 台设备
+# ---- 设置 · 实验 ----
+Capy's review checks the endpoints and services a pull request touches against live telemetry and notes whether production degrades when it merges.	Capy 评审会结合实时遥测检查拉取请求涉及的端点和服务，并注明合并后生产环境是否退化。
+Each one is off until you turn it on	每一项在开启前都处于关闭状态
+Try features before they ship	抢先体验未发布功能
+Available to you	对你可用
+Review telemetry	评审遥测
+# ---- 设置 · Git ----
+Personal overrides for threads you start; Org default inherits the organization setting	针对你启动线程的个人覆盖；组织默认值继承组织设置
+Who authors and co-authors Capy's commits, on desktop your own Git authors	Capy 提交的作者与共同作者；桌面端使用你自己的 Git 作者
+A verified email from your GitHub account, defaults to a private address	来自你 GitHub 账户的已验证邮箱，默认为私密地址
+Drafts stay unpublished until you ask for a ready pull request	草稿保持未发布，直到你请求可合并的拉取请求
+Conflict updates wake threads active within this many days	冲突更新会唤醒在此天数内活跃过的线程
+When checks fail or settle on a pull request Capy opened	Capy 打开的拉取请求检查失败或完成时
+Adds an Open in Capy button to pull requests Capy opens	在 Capy 打开的拉取请求中添加“在 Capy 中打开”按钮
+Only these GitHub bots can leave feedback Capy acts on	只有这些 GitHub 机器人可以留下 Capy 会处理的反馈
+Commit identity, signatures, and branch names	提交身份、签名和分支名称
+When an open pull request becomes conflicted	打开的拉取请求发生冲突时
+How Capy commits and handles pull requests	Capy 如何提交和处理拉取请求
+Sign commits with your managed GPG key	使用托管 GPG 密钥签署提交
+Reviews and comments from listed bots	来自列表机器人的评审和评论
+Merge-conflict max thread age in days	合并冲突线程的最大天数
+Reviews and comments from people	来自成员的评审和评论
+Merge-conflict max thread age	合并冲突线程最大时长
+Prefix for new Capy branches	新 Capy 分支的前缀
+Open pull requests as	拉取请求的创建身份
+You, Capy co-author	你，Capy 为共同作者
+Open in Capy button	“在 Capy 中打开”按钮
+Review bot feedback	评审机器人反馈
+Conflict response	冲突响应
+Ready for review	可评审
+you@company.com	you@company.com
+Bot list source	机器人列表来源
+Signed commits	已签名提交
+Human feedback	成员反馈
+No review bots	无评审机器人
+Commit author	提交作者
+Branch prefix	分支前缀
+Commit email	提交邮箱
+Review bots	评审机器人
+Org default	组织默认
+CI results	CI 结果
+Bot list	机器人列表
+Add bot	添加机器人
+Ignore	忽略
+Shown	显示
+React	响应
+Seen	已读
+Git	Git
+Bot	机器人
+# ---- 设置 · 导入 ----
+Find sessions on this PC, then choose which become threads	在本机查找会话，然后选择哪些转为线程
+Bring sessions from other coding agents into Capy	将其他编程智能体的会话导入 Capy
+Sessions in ~/.claude	~/.claude 中的会话
+Sessions in ~/.codex	~/.codex 中的会话
+Import history	导入历史
+Claude Code	Claude Code
+Anthropic	Anthropic
+# ---- 设置 · 指令 ----
+What Capy follows in every thread	Capy 在每个线程中都遵循的内容
+Open one to edit it	打开一个即可编辑
+Every project	每个项目
+Empty	空
+# ---- 设置 · 集成 ----
+Start threads from Slack messages and reply in thread	从 Slack 消息启动线程并在线程中回复
+Reach private services from machines on your tailnet	从你的 tailnet 机器访问私有服务
+Repositories, pull requests, and your account	仓库、拉取请求和你的账户
+iOS and Android cloud devices for the agent	供智能体使用的 iOS 和 Android 云设备
+Delegate issues to Capy from Linear	从 Linear 向 Capy 委派问题
+Connected accounts and workspaces	已连接的账户和工作区
+Tailscale	Tailscale
+Revyl	Revyl
+# ---- 设置 · MCP ----
+Teach Capy to work with the services your team uses	让 Capy 学会使用你团队的服务
+Plugins, skills, and templates, listed by Capy	由 Capy 列出的插件、技能和模板
+No plugins or MCP servers	无插件或 MCP 服务器
+Explore the marketplace	浏览市场
+Loading marketplace	正在加载市场
+Set up with Capy	与 Capy 一起设置
+Start a thread	启动线程
+# ---- 设置 · 模型 ----
+Threads move between subscriptions that serve the same model, keeping each thread on one while its cache is warm	线程会在提供同一模型的订阅之间移动；缓存仍热时，每个线程固定使用其中一个
+The thread uses the next subscription or key and says so, and asks before Capy credits, in every thread	线程改用下一个订阅或密钥并予以说明；使用 Capy 积分前会先询问
+Threads switch to Particle-1 with no usage charge; cloud machine time still uses credits or plan hours	线程将切换到 Particle-1 且不收取用量费；云机器时间仍消耗积分或套餐时长
+For each model, a thread runs on the first subscription or key below that serves it	对于每个模型，线程会使用下方第一个可提供该模型的订阅或密钥
+Turning a model off turns it off for every member, Served by shows your own threads	关闭模型会对所有成员生效；“由…提供”显示你自己的线程
+What a thread does when the subscription or key serving its model is out of usage	提供其模型的订阅或密钥用量耗尽时线程的行为
+What a thread does when the plan's included usage or the credit balance runs out	套餐包含用量或积分余额耗尽时线程的行为
+Serves models nothing else serves, from your organization's balance	从组织余额提供其他方式无法提供的模型
+Members can choose what happens when a subscription or key runs out	成员可选择订阅或密钥用尽时的行为
+Their own come first in threads they own, then the organization's	在其自己的线程中优先使用自己的连接，然后是组织的
+Used when no web or Slack default applies, and for service users	在没有 Web 或 Slack 默认值时使用，也用于服务用户
+Every member's threads use these after their own, in this order	每个成员的线程在用自己的连接之后按此顺序使用
+Members can connect their own subscriptions and keys	成员可以连接自己的订阅和密钥
+What every member can do with their own connections	每个成员可以用自己的连接做什么
+The model a thread starts on when nobody picks one	无人选择时线程启动所用的模型
+The organization's setting applies to every thread	组织设置适用于每个线程
+Threads you own run on these first, in this order	你拥有的线程按此顺序优先使用
+Used for threads started from Linear issues	用于从 Linear 问题启动的线程
+400,000 standard, 217,600 in Fast mode	标准模式 400,000，快速模式 217,600
+Set by your pick in the home composer	由你在主页输入框中的选择决定
+Used for threads you start from Slack	用于你从 Slack 启动的线程
+Spread usage across my subscriptions	在我的订阅之间分摊用量
+When a subscription or key runs out	订阅或密钥用尽时
+1.1M standard, 272K in Fast mode	标准模式 1.1M，快速模式 272K
+When included usage runs out	包含用量耗尽时
+Actions for Capy credits	Capy 积分操作
+Ask before Capy credits	使用 Capy 积分前询问
+Organization connections	组织连接
+Switch to a free model	切换到免费模型
+Organization default	组织默认
+Default models	默认模型
+Your connections	你的连接
+No connections	无连接
+Add connection	添加连接
+Capy credits	Capy 积分
+Expand Capy credits	展开 Capy 积分
+Reasoning	推理
+Served by	由…提供
+Compact at	压缩阈值
+Output $	输出 $
+Input $	输入 $
+Context	上下文
+Medium	中
+Hunyuan	混元
+Xiaomi	小米
+Amazon	亚马逊
+Qwen	Qwen
+Meta	Meta
+Kimi	Kimi
+Z.ai	Z.ai
+Grok	Grok
+Gemini	Gemini
+MiniMax	MiniMax
+Particle	Particle
+Subquadratic	Subquadratic
+Web	Web
+# ---- 设置 · 通知 ----
+Subscribed threads and Captains stay in your sidebar and notify you	已订阅的线程和队长会留在侧边栏并通知你
+When you write in a thread or Captain you are not subscribed to	当你在未订阅的线程或队长中发言时
+Show a system notification when a thread finishes or needs you	线程完成或需要你时显示系统通知
+Choose which completions reach you on each channel	选择哪些完成事件可通过各渠道通知你
+Ring this device the way a finished thread would	像线程完成时那样让本设备响铃
+Link your Slack account to get direct messages	关联 Slack 账户以接收私信
+How Capy reaches you when a thread comes back	线程返回时 Capy 如何通知你
+Plays when a thread finishes or needs you	线程完成或需要你时播放
+Marketing, account, and billing email	营销、账户和账单邮件
+Enabled for all completions	对所有完成事件启用
+Your own clip, up to 2 MB	你自己的音频片段，最大 2 MB
+Subscribe when you write	发言时订阅
+Preview completion sound	试听完成音效
+Send test notification	发送测试通知
+Upload custom sound	上传自定义音效
+Push notifications	推送通知
+Test notification	测试通知
+Custom sound file	自定义音效文件
+Completion sound	完成音效
+Subscriptions	订阅
+Custom sound	自定义音效
+Email	邮件
+Ask	询问
+# ---- 设置 · 个人资料 ----
+Shown to teammates and used to sign in	对队友显示，并用于登录
+Permanently revoke your access to Capy	永久撤销你对 Capy 的访问权限
+For support and API requests	用于支持和 API 请求
+Shown across your account	在账户中显示
+Change profile picture	更换头像
+Shown to teammates	对队友显示
+Profile picture	头像
+Delete account	删除账户
+Change email	更换邮箱
+Copy user ID	复制用户 ID
+Danger zone	危险区域
+Full name	姓名
+User ID	用户 ID
+user ID	用户 ID
+# ---- 设置 · 推荐 ----
+You and each referee earn up to $500 in credits after their first full-price payment	你和每位被推荐人在其首次全价付款后最多可获得 500 美元积分
+# ---- 设置 · 评审 ----
+Pull requests in these repositories are reviewed automatically; enabling one bills this organization for its rounds	这些仓库中的拉取请求会被自动评审；启用某个仓库会由本组织支付其评审轮次费用
+A personal switch; the organization's filters still apply	个人开关；组织筛选仍会生效
+No repositories in this organization's projects yet	本组织的项目中暂无仓库
+Add a repository to automatic reviews	添加仓库以自动评审
+Where Capy reviews pull requests	Capy 评审拉取请求的范围
+No repositories to add	没有可添加的仓库
+Enabled repositories	已启用的仓库
+Your pull requests	你的拉取请求
+Add repository	添加仓库
+# ---- 设置 · 安全 ----
+Sign in with Face ID, Touch ID, Windows Hello or a security key, and with two-step verification on, a passkey also works as the second step	使用 Face ID、Touch ID、Windows Hello 或安全密钥登录；开启两步验证后，通行密钥也可充当第二步
+Turn on to ask for a passkey, an authenticator code or a recovery code after a password or email code	开启后，在密码或邮箱验证码之后会要求通行密钥、验证器代码或恢复码
+Set up when you turn on two-step verification, with an app like 1Password or Google Authenticator	开启两步验证时用 1Password 或 Google Authenticator 等应用设置
+A second step after a password or email-code sign-in, and a passkey sign-in covers both steps	密码或邮箱验证码登录后的第二步；通行密钥登录可同时覆盖两步
+Sign in with a code sent to j5tv9nfzhn@privaterelay.appleid.com	使用发送到 j5tv9nfzhn@privaterelay.appleid.com 的验证码登录
+Connected as j5tv9nfzhn@privaterelay.appleid.com	已连接为 j5tv9nfzhn@privaterelay.appleid.com
+Add one to sign in without waiting for a code	添加一个即可免等待验证码登录
+Available once two-step verification is on	开启两步验证后可用
+How you confirm it's you when you sign in	登录时如何确认是你本人
+Ways you can sign in to this account	登录此账户的方式
+Sign in with your Google account	使用 Google 账户登录
+Add a passkey to turn this on	添加通行密钥以开启
+Require a passkey to sign in	要求使用通行密钥登录
+Two-step verification	两步验证
+Authenticator app	验证器应用
+Sign-in methods	登录方式
+Recovery codes	恢复码
+GitHub actions	GitHub 操作
+Add a passkey	添加通行密钥
+Set password	设置密码
+No passkeys	无通行密钥
+Email code	邮箱验证码
+Password	密码
+Passkeys	通行密钥
+Connect	连接
+# ---- 设置 · 快捷键 ----
+Hold the shortcut while you talk, release to insert the text	说话时按住快捷键，松开即插入文字
+Issue or new issue focused, not typing or selecting text	聚焦问题或新问题，未在输入或选中文本
+Thread with two or more panes shown, outside dialogs	显示两个及以上面板的线程，且不在对话框中
+Pull request, Pulls row, or thread shown, not typing	显示拉取请求、拉取列表行或线程，且未在输入
+Edit shortcut for Next unread Captain or thread	编辑快捷键：下一个未读队长或线程
+Edit shortcut for Switch to favorite model 1–9	编辑快捷键：切换到收藏模型 1–9
+Edit shortcut for Switch Captains and Threads	编辑快捷键：切换队长与线程
+Edit shortcut for Show pull request overview	编辑快捷键：显示拉取请求概览
+Edit shortcut for Jump to sidebar thread 1–9	编辑快捷键：跳转到侧边栏线程 1–9
+Edit shortcut for Next issue that needs you	编辑快捷键：下一个需要你的问题
+Pane open, outside other fields and guests	面板已打开，且不在其他字段和访客页面中
+Edit shortcut for Comment on selected text	编辑快捷键：评论选中文本
+Edit shortcut for Toggle pane full screen	编辑快捷键：切换面板全屏
+Edit shortcut for Show pull request guide	编辑快捷键：显示拉取请求指南
+Edit shortcut for Previous sidebar thread	编辑快捷键：上一个侧边栏线程
+Actions for Next unread Captain or thread	操作：下一个未读队长或线程
+Actions for Switch to favorite model 1–9	操作：切换到收藏模型 1–9
+Edit shortcut for Download preview image	编辑快捷键：下载预览图片
+Edit shortcut for Copy pull request link	编辑快捷键：复制拉取请求链接
+Edit shortcut for Show pull request diff	编辑快捷键：显示拉取请求差异
+Tab opened from another tab, not typing	从其他标签页打开的标签页，且未在输入
+Actions for Switch Captains and Threads	操作：切换队长与线程
+Edit shortcut for Previous item in list	编辑快捷键：列表上一项
+Actions for Show pull request overview	操作：显示拉取请求概览
+Actions for Jump to sidebar thread 1–9	操作：跳转到侧边栏线程 1–9
+Edit shortcut for Archive or unarchive	编辑快捷键：归档或取消归档
+Outside dialogs and menus, not typing	不在对话框和菜单中，且未在输入
+Edit shortcut for Focus previous pane	编辑快捷键：聚焦上一个面板
+Edit shortcut for Send media comments	编辑快捷键：发送媒体评论
+Edit shortcut for Previous thread tab	编辑快捷键：上一个线程标签页
+Edit shortcut for Back to opening tab	编辑快捷键：返回打开时的标签页
+Edit shortcut for Next sidebar thread	编辑快捷键：下一个侧边栏线程
+Edit shortcut for Select item in list	编辑快捷键：选择列表项
+Edit shortcut for Settle or un-settle	编辑快捷键：标记已处理或取消
+Actions for Next issue that needs you	操作：下一个需要你的问题
+Captain thread open, outside dialogs	队长线程已打开，且不在对话框中
+Actions for Comment on selected text	操作：评论选中文本
+Edit shortcut for Copy preview image	编辑快捷键：复制预览图片
+Edit shortcut for Open command menu	编辑快捷键：打开命令菜单
+Edit shortcut for Toggle right pane	编辑快捷键：切换右侧面板
+Actions for Toggle pane full screen	操作：切换面板全屏
+Edit shortcut for Upload attachment	编辑快捷键：上传附件
+Edit shortcut for Open model picker	编辑快捷键：打开模型选择器
+Actions for Show pull request guide	操作：显示拉取请求指南
+Actions for Previous sidebar thread	操作：上一个侧边栏线程
+Edit shortcut for Next item in list	编辑快捷键：列表下一项
+Edit shortcut for Reopen closed tab	编辑快捷键：重新打开已关闭标签页
+Access request waiting, not typing	访问请求等待中，且未在输入
+Edit shortcut for Find in terminal	编辑快捷键：在终端中查找
+Actions for Download preview image	操作：下载预览图片
+Actions for Copy pull request link	操作：复制拉取请求链接
+Actions for Show pull request diff	操作：显示拉取请求差异
+Edit shortcut for Change assignees	编辑快捷键：更改指派
+Edit shortcut for Close other tabs	编辑快捷键：关闭其他标签页
+Media comments queued, not typing	媒体评论已排队，且未在输入
+Edit shortcut for Focus next pane	编辑快捷键：聚焦下一个面板
+Edit shortcut for New side thread	编辑快捷键：新建侧边线程
+Edit shortcut for Next thread tab	编辑快捷键：下一个线程标签页
+Actions for Previous item in list	操作：列表上一项
+Edit shortcut for Change priority	编辑快捷键：更改优先级
+Edit shortcut for Jump to tab 1–9	编辑快捷键：跳转到标签页 1–9
+Edit shortcut for Toggle sidebar	编辑快捷键：切换侧边栏
+Edit shortcut for Focus composer	编辑快捷键：聚焦输入框
+Edit shortcut for Submit request	编辑快捷键：提交请求
+Edit shortcut for Focus terminal	编辑快捷键：聚焦终端
+Edit shortcut for Open in editor	编辑快捷键：在编辑器中打开
+Edit shortcut for Thread actions	编辑快捷键：线程操作
+Edit shortcut for Mark as unread	编辑快捷键：标为未读
+Actions for Archive or unarchive	操作：归档或取消归档
+Edit shortcut for Open in GitHub	编辑快捷键：在 GitHub 中打开
+Composer or thread body focused	输入框或线程正文已聚焦
+Actions for Focus previous pane	操作：聚焦上一个面板
+Edit shortcut for Open settings	编辑快捷键：打开设置
+Edit shortcut for Allow request	编辑快捷键：允许请求
+Actions for Send media comments	操作：发送媒体评论
+Actions for Previous thread tab	操作：上一个线程标签页
+Actions for Back to opening tab	操作：返回打开时的标签页
+Actions for Next sidebar thread	操作：下一个侧边栏线程
+Actions for Select item in list	操作：选择列表项
+Actions for Settle or un-settle	操作：标记已处理或取消
+Edit shortcut for Change status	编辑快捷键：更改状态
+Edit shortcut for Change labels	编辑快捷键：更改标签
+Edit shortcut for Open browser	编辑快捷键：打开浏览器
+Edit shortcut for New terminal	编辑快捷键：新建终端
+Actions for Copy preview image	操作：复制预览图片
+Edit shortcut for Search files	编辑快捷键：搜索文件
+Edit shortcut for Copy tab URL	编辑快捷键：复制标签页 URL
+Edit shortcut for Previous tab	编辑快捷键：上一个标签页
+Pull request open, not typing	拉取请求已打开，且未在输入
+Next unread Captain or thread	下一个未读队长或线程
+Actions for Open command menu	操作：打开命令菜单
+Actions for Toggle right pane	操作：切换右侧面板
+Actions for Upload attachment	操作：上传附件
+Edit shortcut for Voice input	编辑快捷键：语音输入
+Actions for Open model picker	操作：打开模型选择器
+Actions for Next item in list	操作：列表下一项
+Actions for Reopen closed tab	操作：重新打开已关闭标签页
+Switch to favorite model 1–9	切换到收藏模型 1–9
+Edit shortcut for New thread	编辑快捷键：新建线程
+Edit shortcut for Open diffs	编辑快捷键：打开差异
+Actions for Find in terminal	操作：在终端中查找
+Actions for Change assignees	操作：更改指派
+Actions for Close other tabs	操作：关闭其他标签页
+Switch Captains and Threads	切换队长与线程
+Actions for Focus next pane	操作：聚焦下一个面板
+Actions for New side thread	操作：新建侧边线程
+Edit shortcut for Save file	编辑快捷键：保存文件
+Actions for Next thread tab	操作：下一个线程标签页
+Actions for Change priority	操作：更改优先级
+Edit shortcut for Close tab	编辑快捷键：关闭标签页
+Actions for Jump to tab 1–9	操作：跳转到标签页 1–9
+Show pull request overview	显示拉取请求概览
+Jump to sidebar thread 1–9	跳转到侧边栏线程 1–9
+Thread or folder menu open	线程或文件夹菜单已打开
+Actions for Toggle sidebar	操作：切换侧边栏
+Edit shortcut for Stop run	编辑快捷键：停止运行
+Actions for Focus composer	操作：聚焦输入框
+Actions for Submit request	操作：提交请求
+Actions for Focus terminal	操作：聚焦终端
+Actions for Open in editor	操作：在编辑器中打开
+Actions for Thread actions	操作：线程操作
+Actions for Mark as unread	操作：标为未读
+Actions for Open in GitHub	操作：在 GitHub 中打开
+Edit shortcut for Next tab	编辑快捷键：下一个标签页
+Next issue that needs you	下一个需要你的问题
+Actions for Open settings	操作：打开设置
+Actions for Allow request	操作：允许请求
+Actions for Change status	操作：更改状态
+Actions for Change labels	操作：更改标签
+Edit shortcut for Forward	编辑快捷键：前进
+Edit shortcut for New tab	编辑快捷键：新建标签页
+Edit shortcut for Pin tab	编辑快捷键：固定标签页
+Comment on selected text	评论选中文本
+List focused, not typing	列表已聚焦，且未在输入
+Actions for Open browser	操作：打开浏览器
+Actions for New terminal	操作：新建终端
+Actions for Search files	操作：搜索文件
+Edit shortcut for Delete	编辑快捷键：删除
+Actions for Copy tab URL	操作：复制标签页 URL
+Actions for Previous tab	操作：上一个标签页
+Toggle pane full screen	切换面板全屏
+Show pull request guide	显示拉取请求指南
+Previous sidebar thread	上一个侧边栏线程
+Actions for Voice input	操作：语音输入
+Download preview image	下载预览图片
+Copy pull request link	复制拉取请求链接
+Pull request page open	拉取请求页面已打开
+Show pull request diff	显示拉取请求差异
+Actions for New thread	操作：新建线程
+Actions for Open diffs	操作：打开差异
+Edit shortcut for Back	编辑快捷键：后退
+Message text selected	已选中消息文本
+Image preview focused	图片预览已聚焦
+Previous item in list	列表上一项
+Actions for Save file	操作：保存文件
+Actions for Close tab	操作：关闭标签页
+Voice input shortcut	语音输入快捷键
+Request form waiting	请求表单等待中
+Archive or unarchive	归档或取消归档
+Actions for Stop run	操作：停止运行
+Actions for Next tab	操作：下一个标签页
+Focus previous pane	聚焦上一个面板
+Send media comments	发送媒体评论
+Previous thread tab	上一个线程标签页
+Back to opening tab	返回打开时的标签页
+Next sidebar thread	下一个侧边栏线程
+Select item in list	选择列表项
+Settle or un-settle	标记已处理或取消
+Actions for Forward	操作：前进
+Actions for New tab	操作：新建标签页
+Actions for Pin tab	操作：固定标签页
+Copy preview image	复制预览图片
+Actions for Delete	操作：删除
+Open command menu	打开命令菜单
+Toggle right pane	切换右侧面板
+Upload attachment	上传附件
+Open model picker	打开模型选择器
+Command menu open	命令菜单已打开
+Next item in list	列表下一项
+Reopen closed tab	重新打开已关闭标签页
+Composer focused	输入框已聚焦
+Find in terminal	在终端中查找
+Thread menu open	线程菜单已打开
+Change assignees	更改指派
+Close other tabs	关闭其他标签页
+Search shortcuts	搜索快捷键
+Actions for Back	操作：后退
+Focus next pane	聚焦下一个面板
+New side thread	新建侧边线程
+Next thread tab	下一个线程标签页
+Change priority	更改优先级
+Jump to tab 1–9	跳转到标签页 1–9
+Toggle sidebar	切换侧边栏
+Focus composer	聚焦输入框
+Submit request	提交请求
+Focus terminal	聚焦终端
+Open in editor	在编辑器中打开
+Thread actions	线程操作
+Mark as unread	标为未读
+Open in GitHub	在 GitHub 中打开
+Open settings	打开设置
+Allow request	允许请求
+Change status	更改状态
+Change labels	更改标签
+Hold to talk	按住说话
+Open browser	打开浏览器
+New terminal	新建终端
+Search files	搜索文件
+Copy tab URL	复制标签页 URL
+Previous tab	上一个标签页
+Keybinding	按键绑定
+Open diffs	打开差异
+Not typing	未在输入
+Reset all	全部重置
+Save file	保存文件
+Stop run	停止运行
+Next tab	下一个标签页
+Command	命令
+Desktop	桌面
+Pin tab	固定标签页
+Delete	删除
+Left	左
+Right	右
+Down	下
+Up	上
+Tab	Tab
+Edit	编辑
+When	条件
+# ---- 设置 · 技能 ----
+Capy sees each name and description, and opens a skill when a task matches	Capy 会看到每个名称和描述，并在任务匹配时打开相应技能
+Instructions Capy uses when a task matches	任务匹配时 Capy 使用的指令
+Skills in Drive	云盘中的技能
+Search skills	搜索技能
+No skills	无技能
+New skill	新建技能
+# ---- 补漏 ----
+Issues	问题
+Instructions	指令
+Display options	显示选项
+Schedule	计划
+Max	最高
+None	无
+System notifications	系统通知
+Always	始终
+Pin	固定
+Manage projects, setup, snapshots, and environment variables, or create new projects from repositories	管理项目、设置、快照和环境变量，或从仓库创建新项目
+No projects yet, install the Capy GitHub App to pick repositories	暂无项目，安装 Capy GitHub App 以选择仓库
+Install the Capy GitHub App	安装 Capy GitHub App
+Non-human identities for automation and integrations	用于自动化和集成的非人类身份
+Service users and keys for programmatic access	用于程序化访问的服务用户和密钥
+Credentials that act as you or a service user	以你或服务用户身份行使权限的凭证
+Create service user	创建服务用户
+No service users	无服务用户
+Search API keys	搜索 API 密钥
+Create API key	创建 API 密钥
+Service users	服务用户
+API keys	API 密钥
+3 API keys	3 个 API 密钥
+GitHub	GitHub
+Notion	Notion
+Codex	Codex
+OpenAI	OpenAI
+NVIDIA	NVIDIA
+Linear	Linear
+Slack	Slack
+DeepSeek	DeepSeek
+# ---- 线程交互 ----
+Stream every trace, log and deploy into one searchable timeline and find the failing request in seconds.	将所有追踪、日志和部署汇入一条可搜索的时间线，几秒内找到失败的请求。
+Your first message is waiting for access; send this one after it is allowed	你的第一条消息正在等待授权，获准后再发送这条
+Unlocks cloud machines, pull request truth, checks, and Capy review	解锁云机器、拉取请求真实状态、检查和 Capy 评审
+Your first message is waiting for access; retry after it is allowed	你的第一条消息正在等待授权，获准后请重试
+Finish the installer that opened, this card updates on its own	完成已打开的安装程序，此卡片会自动更新
+Explore a direction without adding it to this conversation	在不加入当前对话的情况下探索一个方向
+It isn't answering. If it stopped, Capy is restarting it.	它没有响应。若已停止，Capy 正在重启它。
+Unlocks live pull request state, checks, and Capy review	解锁实时拉取请求状态、检查和 Capy 评审
+Subscribed Captains stay in your sidebar and notify you	已订阅的队长会留在侧边栏并通知你
+That drive doesn't exist or you don't have access to it	该云盘不存在或你无权访问
+Check that this browser can play sound, then try again	请检查此浏览器能否播放声音，然后重试
+Subscribed threads stay in your sidebar and notify you	已订阅的线程会留在侧边栏并通知你
+A client id you registered with the server yourself	你自行在服务器注册的客户端 ID
+This thread was stopped on its computer moments ago	该线程刚刚在其计算机上停止
+Wait for the desktop to connect, then turn sound on	等待桌面连接后再开启声音
+Or tell Capy you can't, or how to do it another way	或告诉 Capy 你无法完成，或换个方式
+Visible only to you; your threads use your account	仅你可见；你的线程使用你的账户
+This client's hello did not list the audio feature	此客户端的握手未列出音频功能
+Canvas already holds a different rendering context	画布已持有不同的渲染上下文
+Reopen the thread this file came from to send them	重新打开此文件所在的线程以发送
+The server's hello did not list the audio feature	服务器的握手未列出音频功能
+Wait for the desktop to connect, then paste again	等待桌面连接后再粘贴
+The desktop did not confirm the paste, try again	桌面未确认粘贴，请重试
+This Mac is streaming as many windows as it can	这台 Mac 正在以其最大能力串流窗口
+This organization cannot receive these credits	该组织无法接收这些积分
+Server found, a header credential is required	找到服务器，需要请求头凭证
+This device's app is too old to list folders	此设备的应用版本过旧，无法列出文件夹
+Wake to watch the desktop, 5 minutes prepaid	唤醒以观看桌面，预付 5 分钟
+The live view opens when computer use starts	实时视图会在电脑操作开始时打开
+This offer has reached its redemption limit	该优惠已达兑换上限
+Finish signing in from the main Capy window	请从主 Capy 窗口完成登录
+The desktop did not answer after 6 attempts	桌面在 6 次尝试后仍未响应
+Capy runs commands on This PC with Git Bash	Capy 在此电脑上使用 Git Bash 运行命令
+Organization created, image upload failed	组织已创建，但图片上传失败
+The machine is asleep or runs no desktop	机器已休眠或未运行桌面
+Thread created, but Slack linking failed	线程已创建，但 Slack 关联失败
+Socket is not ready for a clipboard read	套接字尚未准备好读取剪贴板
+The check succeeded without credentials	检查在无凭证的情况下成功
+The canvas shows your own Paper session	画布显示你自己的 Paper 会话
+Read when the current response finishes	当前回复结束后读取
+Could not remove the pull request link	无法移除拉取请求链接
+Ask to sign in when a thread needs it	线程需要时请求登录
+Socket closed during a clipboard read	读取剪贴板期间套接字关闭
+A clipboard read is already in flight	已有剪贴板读取正在进行
+The machine isn't serving a desktop	机器未提供桌面
+You'll need it at your next sign-in	下次登录时你会需要它
+Grant the App access to these repos	授予该 App 访问这些仓库的权限
+Paper didn't issue an embed session	Paper 未签发嵌入会话
+Sends when the current run finishes	当前运行结束后发送
+Install Git for Windows to continue	安装 Git for Windows 以继续
+Allow Capy to control applications	允许 Capy 控制应用
+This ask can no longer be reopened	该请求已无法重新打开
+Could not compact the conversation	无法压缩对话
+Install on another GitHub account	安装到另一个 GitHub 账户
+The desktop canvas is not mounted	桌面画布未挂载
+Don't ask when nothing is running	没有运行内容时不询问
+Could not install Git for Windows	无法安装 Git for Windows
+You administer this organization	你管理此组织
+Could not paste into the desktop	无法粘贴到桌面
+Connect GitHub to reveal details	连接 GitHub 以显示详情
+Allow a message on your computer	允许在你的电脑上执行一条消息
+Send another message to continue	再发送一条消息以继续
+Turns on checks and Capy review	开启检查和 Capy 评审
+Connect Paper to view this file	连接 Paper 以查看此文件
+Not in this Captain's drive yet	尚不在此队长的云盘中
+This file isn't on this machine	此文件不在这台机器上
+Allow Capy to use your computer	允许 Capy 使用你的电脑
+The move could not be cancelled	无法取消移动
+Starts from the last checkpoint	从最后一个检查点开始
+Couldn't load this conversation	无法加载此对话
+Minimize to picture in picture	最小化为画中画
+Server found, sign-in required	找到服务器，需要登录
+The phone could not be started	手机未能启动
+Send feedback to the Capy team	向 Capy 团队发送反馈
+The root node cannot be moved	无法移动根节点
+Join an existing organization	加入现有组织
+Run a command in the terminal	在终端中运行命令
+Turn sound on again to retry	再次开启声音以重试
+Could not stream this window	无法串流此窗口
+Set up two-step verification	设置两步验证
+Could not add the subscriber	无法添加订阅者
+Pick from your installation	从你的安装中选择
+Only you until you share it	在你共享前仅你可见
+Shared by your organization	由你的组织共享
+Already used a credit offer	已使用过积分优惠
+Could not add these credits	无法添加这些积分
+The stream was not admitted	串流未被允许
+Connect your GitHub account	连接你的 GitHub 账户
+Or tell Capy what to change	或告诉 Capy 要改什么
+Could not start side thread	无法启动侧边线程
+Could not read that folder	无法读取该文件夹
+Could not load invitations	无法加载邀请
+Capy acts as you on GitHub	Capy 在 GitHub 上以你的身份操作
+Could not share the thread	无法共享线程
+Subscribe to this Captain?	订阅此队长？
+Let Capy read Slack as you	允许 Capy 以你的身份读取 Slack
+Could not copy thread code	无法复制线程代码
+Could not link the folder	无法关联文件夹
+Could not open the folder	无法打开文件夹
+Ask for follow-up changes	请求后续更改
+Create a new organization	创建新组织
+Subscribe to this thread?	订阅此线程？
+The ask was not dismissed	请求未被关闭
+Git for Windows installed	Git for Windows 已安装
+Upload failed: no outcome	上传失败：无结果
+Connect your own account	连接你自己的账户
+Connecting to the server	正在连接服务器
+Negotiating the protocol	正在协商协议
+Couldn't open the canvas	无法打开画布
+Could not update Captain	无法更新队长
+Do a step on the desktop	在桌面上执行一步
+The ask was not reopened	请求未重新打开
+The answers did not send	回答未发送
+Could not turn on sound	无法开启声音
+Could not send feedback	无法发送反馈
+Threads can't use this 	线程无法使用此功能
+Hide picture in picture	隐藏画中画
+The answer did not send	回答未发送
+Starts on the first run	首次运行时开始
+No checkpoint saved yet	尚未保存检查点
+Could not send comments	无法发送评论
+This device is offline	此设备离线
+Machine not responding	机器无响应
+Paste text under 1 MiB	粘贴小于 1 MiB 的文本
+Show more recent files	显示更多最近文件
+Open as its own thread	作为独立线程打开
+Choose how to continue	选择如何继续
+Reopen a dismissed ask	重新打开已关闭的请求
+The reply did not send	回复未发送
+Move to another device	移动到另一台设备
+Move to a new worktree	移动到新工作树
+Not kept across reload	刷新后不保留
+Fork with full context	带完整上下文分叉
+Could not send message	无法发送消息
+Could not send answers	无法发送回答
+Could not switch model	无法切换模型
+Could not edit message	无法编辑消息
+Type into the desktop	在桌面中输入
+The machine is asleep	机器已休眠
+No one to transfer to	无人可转移
+Not in this drive yet	尚不在此云盘中
+Connect an MCP server	连接 MCP 服务器
+Cancel move to device	取消移动到设备
+Move to linked folder	移动到已关联文件夹
+Could not load issues	无法加载问题
+No one to share with	无人可共享
+Add a suggested item	添加建议项
+Taking a screenshot	正在截图
+Checking the server	正在检查服务器
+No one to subscribe	无人可订阅
+Runs in this thread	在本线程中运行
+Not in this version	不在当前版本中
+Try Orbit Logs free	免费试用 Orbit Logs
+Open what needs you	打开需要你的内容
+Start a side thread	启动侧边线程
+Reading the window	正在读取窗口
+Computer use ended	电脑操作结束
+Capy Drive is full	Capy 云盘已满
+No issues need you	没有需要你的问题
+Could not stop run	无法停止运行
+Overview is empty	概览为空
+Answer a question	回答一个问题
+Answer one by one	逐条回答
+Or type an answer	或输入回答
+Waiting for Setup	等待设置
+No devices online	无在线设备
+Fork with summary	带摘要分叉
+Discard and close	放弃并关闭
+No pull requests	无拉取请求
+Remove from crew	从队伍中移除
+Edit in composer	在输入框中编辑
+Your own client	你自己的客户端
+Removed on save	保存时移除
+Open in Desktop	在桌面端打开
+Moved to device	已移动到设备
+Pressing a key	正在按键
+Type an answer	输入回答
+Moved to cloud	已移动到云端
+No transcript	无转录
+This computer	此电脑
+No tabs found	未找到标签页
+Added by you	由你添加
+Not answered	未回答
+Not covered	未覆盖
+Close all	全部关闭
+This file	此文件
+Hide	隐藏
+No sign-in	无登录
+Use https	使用 https
+# ---- 表单 / 命令菜单 / 落地页 / 桌面 ----
+All projects	所有项目
+Only you	仅你
+Every member can see and use it	每个成员都可查看和使用
+Visible only to you; members who message your threads can use it	仅你可见；给你线程发消息的成员可以使用
+Available in every project, or only in one	在所有项目中可用，或仅在一个项目中
+Could not read the value	无法读取该值
+Added by your organization; each member connects their own account, and your threads use yours	由你的组织添加；每个成员连接自己的账户，你的线程使用你的
+A loopback server is launched by a command: pick STDIO and put this url under Also listens on	回环服务器由命令启动：选择 STDIO 并将此 URL 填入“同时监听”
+Passed to the process as environment variables when it launches; values are sealed on save	启动时作为环境变量传给进程；保存时值会被加密
+Model-visible values show in full, other values stay hidden; entering rows replaces them	模型可见的值完整显示，其他值保持隐藏；输入行会替换它们
+The check was refused without a credential, so this will likely fail without a key	检查因无凭证被拒，没有密钥很可能会失败
+Sent as request headers on every call to the endpoint; values are sealed on save	每次调用端点时作为请求头发送；保存时值会被加密
+Capy's published identity when the server supports it, else it registers itself	服务器支持时使用 Capy 公布的标识，否则自行注册
+Optional: a loopback url the launched process serves MCP on, instead of stdio	可选：已启动进程提供 MCP 的回环 URL，替代 stdio
+Nothing works without sign-in; members sign in through the server's own login	不登录则无法使用；成员通过服务器自身的登录方式登录
+Connected once for everyone; every thread uses the organization's connection	为所有人统一连接一次；每个线程使用组织的连接
+The check got a sign-in challenge, so this will likely fail without sign-in	检查收到登录挑战，未登录很可能会失败
+Members sign in through the server's own login before Capy can use it	成员需先通过服务器自身登录，Capy 才能使用
+Nothing to set up; the server reads Capy's client metadata document	无需设置；服务器读取 Capy 的客户端元数据文档
+Runs on each thread's machine; checked when a thread starts it	在每个线程的机器上运行；线程启动时检查
+Capy registers a client with the server when a member connects	成员连接时，Capy 会向服务器注册客户端
+Capy talks to a process it launches over stdin and stdout	Capy 通过 stdin/stdout 与它启动的进程通信
+Capy speaks MCP over HTTP to a listening server	Capy 通过 HTTP 对监听中的服务器使用 MCP
+A token Capy sends as a header on every request	每次请求时 Capy 作为请求头发送的令牌
+The server accepts requests without credentials	服务器接受无凭证请求
+No results	无结果
+Could not link the GitHub installation	无法关联 GitHub 安装
+No organization selected	未选择组织
+No machine yet	暂无机器
+This device	此设备
+Recent	最近
+Select	选择
+Could not update the repositories	无法更新仓库
+Could not open the folder picker	无法打开文件夹选择器
+Could not create the project	无法创建项目
+Install the GitHub App	安装 GitHub App
+No folders match	没有匹配的文件夹
+No repositories	无仓库
+Create	创建
+Update the Capy app on that device to link folders	更新该设备上的 Capy 应用以关联文件夹
+Paste a GitHub URL and press Enter	粘贴 GitHub URL 并按 Enter
+Picks a GitHub repository instead	改为选择 GitHub 仓库
+Which repository is this folder?	这个文件夹属于哪个仓库？
+Could not clone the repository	无法克隆仓库
+Enter a GitHub repository URL	输入 GitHub 仓库 URL
+Where does this project live?	这个项目位于哪里？
+Which machine has the folder?	哪台机器有这个文件夹？
+No paired machines	无已配对机器
+No repository yet	暂无仓库
+No folders inside	内部无文件夹
+Clone onto this	克隆到此设备
+Browse in Finder	在 Finder 中浏览
+Choose a folder	选择文件夹
+Name and icon	名称与图标
+No git remote	无 git 远程
+Clone into	克隆到
+Add from	添加自
+Type a project name	输入项目名称
+Folder on a machine	机器上的文件夹
+Sign in with the email this offer was sent to	使用接收此优惠的邮箱登录
+This offer has already been used	此优惠已被使用
+Retries hammer the API right after a deploy, can you cap the backoff and add jitter?	部署后重试会猛打 API，能否限制退避并加入抖动？
+A passkey on your account isn't trusted yet, trust or remove it in Security	你账户上的通行密钥尚不受信任，请在安全设置中信任或移除
+'s folders until you open Capy again. Nothing is running here right now.	的文件夹，直到你再次打开 Capy。目前这里没有任何运行内容。
+Choose an invitation or organization available through your email	选择可通过邮箱获得的邀请或组织
+Could not load organizations available through your email	无法加载可通过邮箱加入的组织
+Your account or organization already used a credit offer	你的账户或组织已使用过积分优惠
+Start a workspace for your team and projects	为你的团队和项目启动工作区
+Choose how to set up your next workspace	选择如何设置你的下一个工作区
+Set up a shared workspace for your team	为你的团队设置共享工作区
+Only owners and admins can add credits	只有所有者和管理员可以添加积分
+Cap retry backoff after deploys	部署后限制重试退避
+Organization for these credits	这些积分的组织
+Billing page empty state	账单页空状态
+Slack or Linear	Slack 或 Linear
+Bump Node to 24	将 Node 升到 24
+Refer a friend	推荐朋友
+To do	待办
+Wake to start a fresh one, 5 minutes prepaid	唤醒以启动新的会话，预付 5 分钟
+The mint answered for another target	铸造服务回应了另一个目标
+Capy starts one when it runs a tool	Capy 在运行工具时启动一个
+Moving the pointer	正在移动指针
+Stop	停止
+# ---- 引导流程 ----
+Could not create the organization	无法创建组织
+Another organization holds this repository's review billing	另一个组织已承担该仓库的评审计费
+Could not save the default model	无法保存默认模型
+Enter a valid email address	输入有效的邮箱地址
+Organizations to join	可加入的组织
+Use another email	换一个邮箱
+Send a new code	重新发送验证码
+Workspace	工作区
+Set up	设置
+Invite	邀请
+This organization already used its intro offer, or the offer has no claims remaining	该组织已使用过新用户优惠，或优惠已无剩余名额
+Close the lid and Capy can carry a thread to the cloud when the work allows it	合上盖子，Capy 也能在允许的情况下把线程带到云端
+Capy moves a thread to the cloud or back when that unblocks the work	当移动能推进工作时，Capy 会把线程移到云端或移回
+Continue without a subscription to use free models or Capy credits	不订阅继续，使用免费模型或 Capy 积分
+Verify the email you were invited at to see the invitation	验证受邀邮箱以查看邀请
+This account or organization already claimed a promotion	此账户或组织已领取过优惠
+Uses credits, your subscription doesn't cover reviews	消耗积分，你的订阅不覆盖评审
+Pull request cards and status post as the work lands	工作落地时发布拉取请求卡片和状态
+Capy credits cover model use without a subscription	Capy 积分可在不订阅的情况下覆盖模型使用
+Connect GitHub and Capy reviews every pull request	连接 GitHub，Capy 将评审每个拉取请求
+The destination organization is no longer eligible	目标组织已不符合条件
+Git goes through Capy, tokens stay on our servers	Git 经由 Capy，令牌保留在我们的服务器
+This organization already redeemed this promotion	该组织已兑换此优惠
+Keeps a temporary cloud copy of uncommitted work	在云端保留未提交工作的临时副本
+An admin of this organization turns reviews on	由该组织的管理员开启评审
+Setup complete without new promotional credits	设置完成，但未获得新的推广积分
+Runs on Capy credits, not your subscription	使用 Capy 积分，而非你的订阅
+Pick how often Capy reviews each repository	选择 Capy 评审每个仓库的频率
+Bring sessions from this computer into Capy	将此电脑上的会话导入 Capy
+Unlocks after your first full-price payment	首次全价付款后解锁
+Checking which repositories Capy can reach	正在检查 Capy 可访问的仓库
+Setup complete without promotional credits	设置完成，但无推广积分
+Could not update the organization picture	无法更新组织图片
+Teammates see this on threads and reviews	队友会在线程和评审中看到
+This promotion belongs to another account	此优惠属于另一个账户
+Sign in with GitHub to pick repositories	使用 GitHub 登录以选择仓库
+Each on its own branch, ready for review	各自在自己的分支上，可供评审
+All optional, and all in Settings later	全部可选，日后也都在设置中
+Capy works in the repositories you pick	Capy 在你选择的仓库中工作
+Capy starts a thread from that message	Capy 会从该消息启动线程
+Edits land on your disk as they happen	编辑会即时落到你的磁盘
+Capy runs on plans you already pay for	Capy 运行在你已付费的套餐上
+You can invite people later either way	两种方式都可以稍后邀请成员
+Private threads, projects and Captains	私密线程、项目和队长
+Setup complete without the trial offer	设置完成，但无试用优惠
+This promotion has no claims remaining	此优惠已无剩余名额
+Replies come back in the Slack thread	回复会回到 Slack 线程
+Could not start the Linear connection	无法启动 Linear 连接
+Delegate an issue to Capy from Linear	从 Linear 向 Capy 委派问题
+Code review is where most teams start	多数团队从代码评审开始
+You can change both in Settings later	两者日后都可在设置中更改
+Capy works the issue like a teammate	Capy 像队友一样处理问题
+It reports back in the agent session	它会在智能体会话中回报
+Capy can carry a thread to the cloud	Capy 可以把线程带到云端
+Change the list any time from GitHub	随时在 GitHub 中更改列表
+This promotion could not be redeemed	此优惠无法兑换
+Git runs with your own credentials	Git 使用你自己的凭证运行
+Could not send a verification code	无法发送验证码
+This promotion was already claimed	此优惠已被领取
+Capy can't reach a repository yet	Capy 暂时无法访问仓库
+Starts private, shared on purpose	默认私密，按需共享
+Every plan includes monthly usage	每个套餐都包含每月用量
+Could not rename the organization	无法重命名组织
+Shown on your threads and reviews	显示在你的线程和评审中
+Could not finish setup, try again	设置未完成，请重试
+Run threads on your own computer	在你自己的电脑上运行线程
+Changes arrive as pull requests	更改以拉取请求形式送达
+Claude Code and Codex sessions	Claude Code 和 Codex 会话
+Your default model is now free	你的默认模型现在是免费的
+Only the repositories you pick	仅限你选择的仓库
+Could not update the workspace	无法更新工作区
+A few things worth turning on	几项值得开启的功能
+Who sees new work by default?	默认谁可以看到新工作？
+May people make private work?	成员可以创建私密工作吗？
+Mention @Capy in any channel	在任意频道 @Capy
+Your team is already on Capy	你的团队已在 Capy
+Credits are still processing	积分仍在处理中
+Runs on your plan's credits	使用你套餐的积分
+Mode, colors and background	模式、颜色和背景
+Capy can reach 1 repository	Capy 可访问 1 个仓库
+Your credits are on the way	你的积分正在路上
+Uses credits from any plan	使用任意套餐的积分
+Mention @Capy in a channel	在频道中 @Capy
+Off: only you move threads	关闭：只有你能移动线程
+Bring a model subscription	带上模型订阅
+Added to your organization	已添加到你的组织
+Runs on your Capy credits	使用你的 Capy 积分
+Make Capy look like yours	把 Capy 打造成你的样子
+Open to your email domain	对邮箱域开放
+Work in your own folders	在你自己的文件夹中工作
+What should we call you?	我们该怎么称呼你？
+From a friend's referral	来自朋友的推荐
+Assign an issue to Capy	向 Capy 指派问题
+Copilot Pro or Business	Copilot Pro 或 Business
+Use your SuperGrok plan	使用你的 SuperGrok 套餐
+No token on the machine	机器上不留令牌
+Found on this computer	在此电脑上找到
+Your trial has started	你的试用已开始
+Assign issues to Capy	向 Capy 指派问题
+Use your ChatGPT plan	使用你的 ChatGPT 套餐
+Use your Claude plan	使用你的 Claude 套餐
+Join an organization	加入组织
+Sign in with GitHub	使用 GitHub 登录
+Linear is connected	Linear 已连接
+Import your history	导入你的历史
+GitHub is connected	GitHub 已连接
+Your plan is active	你的套餐已生效
+Slack is connected	Slack 已连接
+Add them by email	通过邮箱添加
+Already on GitHub	已在 GitHub 上
+People you choose	你选择的人
+Have an invite?	有邀请？
+Create new org	创建新组织
+Keep it shared	保持共享
+Pick a plan	选择套餐
+Imported	已导入
+Open thread	打开线程
+Close thread panel	关闭线程面板
+Chat	对话
+Overview	概览
+Close Overview	关闭概览
+Diffs	差异
+No changes yet	暂无更改
+Shell	终端
+Reply	回复
+Copy message	复制消息
+Edit message	编辑消息
+Worked	用时
+for	
+Scroll to end	滚动到末尾
+message	条消息
+messages	条消息
+Thread usage, 120K tokens	线程用量，120K 令牌
+Test an AI media API without overhauling anything	无需大改动即可测试 AI 媒体 API
+Add AI video and image generation to your apps with ImagineArt API.	使用 ImagineArt API 为你的应用添加 AI 视频和图像生成。
+Copy section	复制区块
+More	更多
+High	高
+Low	低
+Minimal	最低
+XHigh	极高
+Yesterday	昨天
+Connections	连接
+# ---- 探索 · 分类与描述 ----
+Featured	精选
+Popular	热门
+Recently added	最近添加
+View all	查看全部
+Verified by Capy	由 Capy 验证
+Monitoring	监控
+Deployment	部署
+Database	数据库
+Docs	文档
+Design	设计
+Payments	支付
+Productivity	效率
+Other	其他
+Mobile	移动端
+Manage Workers, zones, and edge configuration	管理 Workers、区域和边缘配置
+Investigate errors, traces, and affected releases	调查错误、追踪和受影响的版本
+Search, scrape, crawl, and interact with the live web	搜索、抓取、爬取并与实时网页交互
+Inspect projects, deployments, and build failures	检查项目、部署和构建失败
+Explore events, funnels, feature flags, and recordings	探索事件、漏斗、功能标志和录屏
+Find and update pages, databases, and team knowledge	查找和更新页面、数据库与团队知识
+Inspect projects, schemas, and database queries	检查项目、模式和数据库查询
+Build single-file HTML playgrounds with controls, live preview, and a prompt	通过控件、实时预览和提示词构建单文件 HTML 演练场
+Work hard math problems in rounds or solo, ending in a self-contained proof	以多轮或单人方式攻难题，最终给出自包含证明
+Solve competition math (IMO, Putnam, USAMO) and check proofs adversarially	解答竞赛数学（IMO、Putnam、USAMO）并以对抗方式检查证明
+Run Artisan, Eloquent queries, routes, and migrations in a Laravel app	在 Laravel 应用中运行 Artisan、Eloquent 查询、路由和迁移
+Find models and generate images, video, and audio with fal	用 fal 查找模型并生成图像、视频和音频
+Investigate production issues, root causes, and fixes across your stack	跨技术栈调查生产问题、根因和修复
+Elastic skills and documentation — Elasticsearch, Kibana, Observability, Security, Cloud, ES|QL, OpenTelemetry, and MCP docs access	Elastic 技能与文档——Elasticsearch、Kibana、可观测性、安全、云、ES|QL、OpenTelemetry 以及 MCP 文档访问
+Connect Claude Code to ThousandEyes MCP endpoints and shared ThousandEyes skills for network intelligence workflows	将 Claude Code 连接到 ThousandEyes MCP 端点和共享 ThousandEyes 技能，用于网络智能工作流
+Investigate crashes, real user monitoring, and deployments	调查崩溃、真实用户监控和部署
+Track AI visibility, sentiment, and citations	跟踪 AI 可见性、情绪和引用
+Explore, query, model, embed, and manage Omni Analytics through the REST API and embed SDK. Includes 9 skills, 3 specialized agents, and 4 context rules for model exploration, querying, model building, content browsing, content building, embedding, AI optimization, AI eval, and administration	通过 REST API 和嵌入 SDK 探索、查询、建模、嵌入和管理 Omni Analytics。包含 9 项技能、3 个专用智能体和 4 条上下文规则，覆盖模型探索、查询、模型构建、内容浏览、内容构建、嵌入、AI 优化、AI 评估和管理
+Write, deploy, and debug vals: HTTP endpoints, crons, and email	编写、部署和调试 vals：HTTP 端点、定时任务和邮件
+Manage feature gates and experiments and read their results	管理功能开关和实验并读取结果
+Build, train, and deploy AI models with deep AWS AI/ML expertise brought directly into your coding assistants, covering the surface area of Amazon SageMaker AI	将深厚的 AWS AI/ML 专业知识带入你的编程助手，构建、训练和部署 AI 模型，覆盖 Amazon SageMaker AI 的全部能力面
+Search cloud resources across stacks and delegate tasks to Pulumi Neo	跨堆栈搜索云资源并将任务委派给 Pulumi Neo
+Create, target, roll out, and clean up feature flags	创建、定向、发布和清理功能标志
+Deploy and manage Heroku apps, add-ons, dynos, and logs	部署和管理 Heroku 应用、附加组件、dyno 和日志
+Work with turbopuffer, a serverless vector and full-text search database. Includes guidance for querying (vector ANN, BM25, hybrid), writing, schema management, native embeddings, sharding, pinning, branching, bulk ingestion, and troubleshooting	使用无服务器的向量与全文搜索数据库 turbopuffer。包含查询（向量 ANN、BM25、混合）、写入、模式管理、原生嵌入、分片、固定、分支、批量导入和故障排查指南
+Manage Turso databases, branches, and groups, and run SQL	管理 Turso 数据库、分支和组，并运行 SQL
+Apply Redis best practices for data structures, search, and caching	应用 Redis 数据结构、搜索和缓存最佳实践
+Tune Qdrant collections, search quality, scaling, and migrations	调优 Qdrant 集合、搜索质量、扩缩容和迁移
+Search Postgres docs and apply Postgres best practices to schemas	搜索 Postgres 文档并将 Postgres 最佳实践应用到模式
+Search docs and manage indexes and records in Pinecone	搜索文档并管理 Pinecone 中的索引和记录
+Run actions in thousands of apps through your Zapier account	通过你的 Zapier 账户在数千个应用中执行操作
+Reproduce bugs, inspect UI, and profile Android apps on an emulator	在模拟器上复现缺陷、检查 UI 并分析 Android 应用性能
+Build, debug, and operate Temporal workflows across SDKs and Temporal Cloud	跨 SDK 和 Temporal Cloud 构建、调试和运行 Temporal 工作流
+Plan, test-drive, debug, and review code with a disciplined workflow	以严谨的工作流规划、试运行、调试和评审代码
+Look up Svelte docs and check components with the Svelte autofixer	查阅 Svelte 文档并用 Svelte 自动修复器检查组件
+Draw and export hand-drawn diagrams from chat	在聊天中绘制并导出手绘风格图表
+Manage Webflow sites, CMS collections, pages, and publishing	管理 Webflow 站点、CMS 集合、页面和发布
+Make videos in React with animation, captions, audio, and rendering	用 React 制作带动画、字幕、音频和渲染的视频
+Explore product ideas, audit flows, and turn mockups into working prototypes	探索产品创意、审查流程，并将线框转为可用原型
+Manage orders, invoices, subscriptions, and disputes in PayPal	在 PayPal 中管理订单、发票、订阅和争议
+View accounts, positions, orders, watchlists, and market data	查看账户、持仓、订单、自选列表和市场数据
+Skills for USDC payments, cross-chain transfers, wallets, and smart contracts, plus Circle's MCP server for SDK and docs guidance	用于 USDC 支付、跨链转账、钱包和智能合约的技能，以及 Circle 的 MCP 服务器提供的 SDK 和文档指导
+Read and write invoices, contacts, reports, and payroll	读写发票、联系人、报表和薪资
+Query S&P Capital IQ financials, prices, and transcripts	查询 S&P Capital IQ 财务数据、价格和电话会议记录
+View portfolios, positions, orders, watchlists, and market data, and trade in a Robinhood Agentic account	查看投资组合、持仓、订单、自选列表和市场数据，并在 Robinhood Agentic 账户中交易
+Build, test, and run customer-facing agents on iMessage, WhatsApp, and Slack	在 iMessage、WhatsApp 和 Slack 上构建、测试和运行面向客户的智能体
+Twilio skills for setup, planning, products, and guardrails across SMS, Voice, WhatsApp, AI agents, and 30+ more products	用于设置、规划、产品和防护栏的 Twilio 技能，覆盖 SMS、语音、WhatsApp、AI 智能体及 30 多个产品
+Build forms, analyze responses, and manage contacts	构建表单、分析回答并管理联系人
+Manage your Trello workspace from chat: browse and create boards, view and move lists, create, update, move, archive, and complete cards with labels and due dates, manage checklists, capture Inbox cards, schedule Planner focus time, and search across boards	在聊天中管理你的 Trello 工作区：浏览和创建看板，查看和移动列表，创建、更新、移动、归档和完成带标签与截止日期的卡片，管理清单，收集收件箱卡片，安排 Planner 专注时间，并跨看板搜索
+Create, find, and complete tasks and projects	创建、查找并完成任务和项目
+Search highlights and Reader documents, save articles	搜索高亮和 Reader 文档，保存文章
+Brainstorm domain names and check availability	头脑风暴域名并检查可用性
+Search candidates, move pipelines, and manage HR records	搜索候选人、推进招聘流程并管理人事记录
+Search talent, post jobs, and manage contracts	搜索人才、发布职位并管理合同
+Browse and automate the web with TinyFish: run multi-step web automations, search the web, extract clean page content, and drive remote stealth browser sessions	使用 TinyFish 浏览和自动化网页：执行多步网页自动化、搜索网页、提取干净页面内容，并驱动远程隐身浏览器会话
+Repositories, pull requests, and checks	仓库、拉取请求和检查
+Start threads and get replies in Slack	在 Slack 中启动线程并获取回复
+Issues become threads, and threads update issues	问题转为线程，线程回写问题
+Reach private services from cloud machines	从云机器访问私有服务
+Build and drive iOS and Android apps on cloud devices	在云设备上构建和驱动 iOS 与 Android 应用
+Playground	演练场
+Math Proof	数学证明
+Math Olympiad	数学奥林匹克
+Laravel Boost	Laravel Boost
+Test Android Apps	测试 Android 应用
+Superpowers	超能力
+Product Design	产品设计
+Twilio Developer Kit	Twilio 开发者工具包
+Cloud	云
+Connected	已连接
+Pro	专业版
+Design files the agent can read and edit, shown live in the thread	智能体可读取和编辑、并在线程中实时显示的设计文件
+Capy	Capy
+Nekoha Shizuku	Nekoha Shizuku
