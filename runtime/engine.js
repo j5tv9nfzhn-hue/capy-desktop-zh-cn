@@ -107,7 +107,7 @@
     translateTitle();
     const mo = new MutationObserver((records) => {
       for (const r of records) {
-        if (r.type === 'characterData') schedule(r.target);
+        if (r.type === 'characterData') { doneText.delete(r.target); schedule(r.target); }
         else if (r.type === 'attributes' && r.target) schedule(r.target);
         else for (const n of r.addedNodes) if (n.nodeType === 1 || n.nodeType === 3) schedule(n);
       }

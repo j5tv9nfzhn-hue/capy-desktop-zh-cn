@@ -4,6 +4,8 @@
 
 路线参考开源项目 [SAKURA1175/claude-code-desktop-zh-cn](https://github.com/SAKURA1175/claude-code-desktop-zh-cn)：**不整体替换业务 JS bundle**（避免黑屏与版本脆断），而是以“可备份、可回滚、可预览”的补丁方式本地化界面；Capy 没有 i18n catalog，因此本工程把该路线落地为：
 
+工程当前包含 **2557 条词条、184 条动态规则、59 条主进程替换**，覆盖全部主要页面、设置项、菜单、对话框与托盘。
+
 1. **运行时词典注入**：向 `_shell.html` 注入一个独立脚本，以“文本/属性精确匹配 + 动态规则”方式翻译界面，不改动任何业务 chunk；
 2. **主进程少量定点替换**：菜单、托盘、系统对话框、通知等原生字符串，按精确字面量替换（主进程无法运行 DOM 词典）；
 3. **Chromium 语言包**：补装 `locales/zh-CN.pak`，让日期/数字格式跟随简体中文。
@@ -26,6 +28,14 @@
 ![探索页](docs/captures/page-explore2.png)
 ![安全设置](docs/captures/page-security.png)
 ![拉取请求](docs/captures/final-pulls.png)
+
+> 菜单与对话框同样已本地化：
+
+![命令菜单](docs/captures/dialog-command-menu.png)
+![新建问题](docs/captures/dialog-new-issue.png)
+![模型选择器](docs/captures/dialog-model-picker.png)
+![标签页菜单](docs/captures/menu-tab.png)
+![账户菜单](docs/captures/menu-user.png)
 
 ## 适用环境
 
@@ -80,7 +90,10 @@ node restore.mjs --latest --kill                 :: 回滚到最近一次应用�
 | `backups/<时间戳>` | 每次应用的备份与清单 |
 | `docs/` | 路线说明与截图 |
 
-## 已知边界
+## 覆盖说明
+
+- 已对全部静态路由与常见弹出层做过 CDP 巡检；除设计规范页（`/design`）的示例长文、代码片段、云凭证页的 CLI 命令令牌、模型名/品牌名/统计数字外，界面文案均已中文化。
+- 日期、相对时间、计数、筛选运算符、日历热力图（星期/月份/触达次数）等动态格式由规则生成中文。
 
 - AI 回复、用户输入、代码块、终端（xterm）、编辑器（Monaco/CodeMirror）、`contenteditable` 输入框**不翻译**。
 - 服务端下发的动态内容（插件市场描述等）只有收录进词典的固定文案会翻译；品牌/模型名、版本号、统计数字保留原文。
